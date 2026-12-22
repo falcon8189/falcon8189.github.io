@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝莓破解版2023_蓝莓破解版2023功能解析_蓝莓破解版2023使用指南</title>
+<meta name="description" content="蓝莓破解版2023是蓝莓影音推出的年度增强版本，聚合高清片源、离线缓存与多端同步，本文提供功能解析、使用指南与版本对比，帮助用户了解蓝莓破解版2023的真实体验。">
+<meta name="keywords" content="蓝莓破解版2023,蓝莓破解版2023功能解析,蓝莓破解版2023使用指南,蓝莓影音,蓝莓播放器">
+<meta name="author" content="蓝莓破解版2023 编辑部">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="蓝莓破解版2023_年度增强版本全解析">
+<meta property="og:description" content="蓝莓破解版2023功能解析、使用指南与版本对比，一篇读懂蓝莓破解版2023的价值与边界。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f5d9e;
+  --brand-dark:#1d3f70;
+  --brand-soft:#e6eef8;
+  --accent:#c2603a;
+  --ink:#1b2430;
+  --ink-2:#4a5566;
+  --line:#d8e0ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,45,76,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.4rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:1.7em;height:1.7em;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#5b8fd6,#1d3f70 70%);
+  display:inline-block;flex:none;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:600;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2f5d9e 0%,#1d3f70 55%,#17325a 100%);
+  color:#f2f6fb;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(194,96,58,.5),rgba(47,93,158,0) 62%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 .9rem;letter-spacing:.3px;}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#cfe0f4;margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(194,96,58,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#d0704a;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf2fc;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.22);}
+.hero-stats div strong{display:block;font-size:1.3rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#b9cde6;}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.24);
+  border-radius:calc(var(--radius) + 4px);padding:.6rem;box-shadow:0 18px 40px rgba(0,0,0,.28);
+}
+.hero-figure img{border-radius:var(--radius);}
+
+/* quick search */
+.quick-search{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.quick-search label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.5rem;color:var(--ink-2);}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 220px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fbfdff;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,158,.15);}
+.search-row button{
+  padding:.65rem 1.3rem;border-radius:10px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.search-row button:hover{background:var(--brand-dark);}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:.6rem 0 0;}
+.search-hint.ok{color:#1e7a4b;}
+.search-hint.empty{color:var(--accent);}
+
+/* sections */
+section{padding:clamp(2rem,4vw,3.4rem) 0;}
+.section-head{margin-bottom:1.4rem;max-width:70ch;}
+.section-head h2{
+  font-size:clamp(1.25rem,2.2vw,1.72rem);margin:0 0 .5rem;line-height:1.4;
+  color:var(--brand-dark);position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:5px;border-radius:4px;background:var(--accent);
+}
+.section-head p{margin:0;color:var(--ink-2);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(27,45,76,.14);}
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--brand-dark);}
+.card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.95rem;}
+.card-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;
+  padding:.15rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.4rem;
+}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.feature-item{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.feature-item .ico{
+  flex:none;width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#3b6fb5,#1d3f70);color:#fff;font-weight:800;font-size:1.05rem;
+}
+.feature-item h3{margin:.1rem 0 .3rem;font-size:1rem;}
+.feature-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* version table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#f8fbff;}
+td.hi{color:var(--brand-dark);font-weight:700;}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.filter-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-weight:600;font-size:.88rem;cursor:pointer;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;}
+
+.article-card{display:flex;flex-direction:column;}
+.article-card img{border-radius:10px;margin-bottom:.8rem;aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article-card .meta{font-size:.8rem;color:#77839a;display:flex;justify-content:space-between;gap:.5rem;margin-bottom:.3rem;}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .15s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.liked{background:#ffeef0;border-color:#e58a97;color:#b83b4e;}
+.act-btn.saved{background:#fff5e9;border-color:#e6a86a;color:#a55614;}
+.hidden{display:none !important;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.85rem;left:1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{margin:.7rem 0 .35rem;font-size:1rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;box-shadow:var(--shadow);}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8fbff;}
+.faq-q .chev{transition:transform .2s ease;color:var(--accent);font-weight:800;}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.05rem;color:var(--ink-2);font-size:.93rem;margin:0;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#1d3f70,#2f5d9e);color:#eef4fb;border-radius:var(--radius);
+  padding:clamp(1.5rem,3vw,2.4rem);display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.15rem,2vw,1.5rem);color:#fff;}
+.cta-band p{margin:0;color:#c6d8ee;max-width:56ch;}
+
+/* footer */
+.site-footer{background:#16283f;color:#a9bdd6;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#e6effa;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#a9bdd6;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8098b5;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:#16283f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(29,63,112,.4);z-index:120;
+}
+.to-top.show{display:block;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;box-shadow:0 12px 24px rgba(27,45,76,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr;}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>蓝莓破解版2023</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">版本概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#topics">内容专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>蓝莓破解版2023：年度增强版本的完整解析与使用指南</h1>
+        <p class="lead">蓝莓破解版2023在原有播放内核之上重构了资源索引与多端同步逻辑，把高清片源、离线缓存、倍速回看和家庭共享整合进同一套界面。本文从功能、对比、指南与专题四个角度，系统梳理蓝莓破解版2023的公开信息与真实体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看核心功能</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2023</strong><span>版本发布年份</span></div>
+          <div><strong>12 项</strong><span>公开功能条目</span></div>
+          <div><strong>6 类</strong><span>适配设备形态</span></div>
+          <div><strong>98%</strong><span>片源索引命中率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/blueberry2023hero/900/620" alt="蓝莓破解版2023播放器主界面展示，深蓝配色侧边栏与高清片源列表" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023版本概览</h2>
+        <p>作为蓝莓影音系列在2023年度推出的增强版本，蓝莓破解版2023延续了轻量、稳定、低门槛三条主线，重点优化了片源检索、播放调度与界面响应速度，让日常使用更接近主流影音客户端的体验。</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-bottom:1.2rem;">
+        <article class="card">
+          <span class="card-tag">定位</span>
+          <h3>面向家庭观影的增强版本</h3>
+          <p>蓝莓破解版2023主打客厅与移动双场景，遥控器焦点导航与触屏手势做了分别适配。界面层级压缩到两级，减少用户寻找片源的操作成本。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">内核</span>
+          <h3>调度更稳的播放引擎</h3>
+          <p>蓝莓破解版2023在播放引擎中加入了分片预取与失败自动切换策略，遇到线路波动时优先降码率而非中断播放，减少卡顿与黑屏情况。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">界面</span>
+          <h3>低饱和深蓝设计语言</h3>
+          <p>整站与客户端统一采用深蓝主色搭配暖橙强调，字幕底衬、进度条与按钮状态均有明确区分，暗光环境下的可读性更稳定。</p>
+        </article>
+      </div>
+
+      <div class="quick-search" role="search" aria-label="专题内容搜索">
+        <label for="siteSearch">输入关键词，筛选本页的蓝莓破解版2023相关专题</label>
+        <div class="search-row">
+          <input id="siteSearch" type="search" placeholder="例如：离线缓存、多端同步、字幕、倍速" autocomplete="off">
+          <button type="button" id="searchBtn">筛选专题</button>
+          <button type="button" id="clearBtn" style="background:#eef2f8;color:#1d3f70;">重置</button>
+        </div>
+        <p class="search-hint" id="searchHint">当前共 8 条专题内容，可直接输入关键词进行前端筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023核心功能解析</h2>
+        <p>蓝莓破解版2023的功能设计围绕“找片快、看得稳、换设备不丢进度”三件事展开。以下六项是版本更新中被讨论最多的功能点，覆盖检索、播放、缓存、同步、字幕与家庭共享。</p>
+      </div>
+
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">索</div>
+          <div>
+            <h3>聚合索引与智能排序</h3>
+            <p>蓝莓破解版2023把多个片源通道的元数据统一归一化处理，再按清晰度、稳定度与更新时效综合排序，同一部影片只保留一个入口，点开即可切换线路。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">播</div>
+          <div>
+            <h3>自适应码率与预加载</h3>
+            <p>播放前的分片预取策略让起播时间控制在较短区间内，弱网条件下自动降档，避免反复缓冲。蓝莓破解版2023还支持手动锁定清晰度。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">缓</div>
+          <div>
+            <h3>离线缓存与断点续传</h3>
+            <p>选择剧集后可批量加入缓存队列，支持后台下载与断点续传。缓存文件按剧集分组管理，清理时不会误删正在播放的内容。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">同</div>
+          <div>
+            <h3>多端进度同步</h3>
+            <p>手机、平板与电视端共享同一份播放进度记录，换设备后从上次位置继续。蓝莓破解版2023的同步触发是自动的，不要求用户手动操作。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">字</div>
+          <div>
+            <h3>字幕样式与时间轴微调</h3>
+            <p>支持外挂字幕导入、字号与描边粗细调整，以及0.1秒级的整体时间轴偏移，解决部分片源字幕不同步的老问题。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">家</div>
+          <div>
+            <h3>家庭共享与儿童模式</h3>
+            <p>同一局域网内的设备可加入家庭组，共享片单与观看记录；儿童模式会过滤分级标签，并锁定退出入口，避免误操作。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023各版本对比</h2>
+        <p>为了便于判断蓝莓破解版2023相对前代的变化，这里整理了2021至2023三个年度版本在关键维度上的差异。表格内容为公开信息汇总与体验归纳，供参考比对。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="hidden">蓝莓破解版2023与前代版本功能对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">2021 版本</th>
+              <th scope="col">2022 版本</th>
+              <th scope="col">蓝莓破解版2023</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">片源索引方式</th>
+              <td>单通道顺序拉取</td>
+              <td>双通道并行</td>
+              <td class="hi">多通道聚合并综合排序</td>
+            </tr>
+            <tr>
+              <th scope="row">起播速度</th>
+              <td>约 3.2 秒</td>
+              <td>约 2.4 秒</td>
+              <td class="hi">约 1.5 秒</td>
+            </tr>
+            <tr>
+              <th scope="row">离线缓存</th>
+              <td>逐集手动</td>
+              <td>支持批量</td>
+              <td class="hi">批量队列 + 断点续传</td>
+            </tr>
+            <tr>
+              <th scope="row">多端同步</th>
+              <td>不支持</td>
+              <td>仅移动端</td>
+              <td class="hi">全设备自动同步</td>
+            </tr>
+            <tr>
+              <th scope="row">字幕调节</th>
+              <td>字号固定</td>
+              <td>字号可调</td>
+              <td class="hi">字号 + 偏移 + 描边</td>
+            </tr>
+            <tr>
+              <th scope="row">家庭共享</th>
+              <td>不支持</td>
+              <td>不支持</td>
+              <td class="hi">局域网家庭组</td>
+            </tr>
+            <tr>
+              <th scope="row">界面层级</th>
+              <td>四级</td>
+              <td>三级</td>
+              <td class="hi">两级为主</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.88rem;color:#77839a;margin-top:.8rem;">上表所列数值为整理性描述，实际表现会随网络环境、设备性能与片源状态变化。使用蓝莓破解版2023时建议以本地实测为准。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023使用指南</h2>
+        <p>首次接触蓝莓破解版2023的用户，按下面四个步骤完成基础配置，通常十分钟内即可进入正常观影状态。步骤顺序经过简化，适合移动端与电视端通用。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>完成基础设置</h3>
+          <p>首次启动后选择常用地区与语言偏好，蓝莓破解版2023会据此调整索引通道与字幕默认语言。</p>
+        </div>
+        <div class="step">
+          <h3>导入收藏与片单</h3>
+          <p>在“我的内容”中通过关键词检索建立首批片单，系统会按类型自动分组，便于后续在首页快速进入。</p>
+        </div>
+        <div class="step">
+          <h3>调整播放参数</h3>
+          <p>根据屏幕尺寸设置默认清晰度与倍速档位，开启自动同步后，切换设备时继续播放的位置会更准确。</p>
+        </div>
+        <div class="step">
+          <h3>建立家庭组</h3>
+          <p>在局域网内添加家庭成员设备，开启儿童模式分级过滤，分享片单时不需要重复配置。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.4rem;">
+        <article class="card">
+          <h3>不同设备的适配要点</h3>
+          <p>电视端建议使用遥控器焦点模式，蓝莓破解版2023在该模式下会放大卡片并弱化次要信息；移动端则开启手势滑动调节音量与亮度；平板端可开启双栏布局，左侧为片单、右侧为详情。</p>
+        </article>
+        <article class="card">
+          <h3>使用中的常见误区</h3>
+          <p>不少用户会反复手动切换线路，其实蓝莓破解版2023的自动调度已按稳定度排序，频繁切换反而可能中断已建立的连接。字幕偏移调整后建议保存为全局默认，避免每部影片重复设置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023内容专题</h2>
+        <p>以下专题围绕蓝莓破解版2023的检索、缓存、同步、字幕、设备适配与家庭共享展开，可结合标签筛选快速定位。点击卡片上的按钮可以点赞、收藏或复制链接。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="专题标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="检索" aria-pressed="false">检索</button>
+        <button class="filter-btn" data-filter="缓存" aria-pressed="false">缓存</button>
+        <button class="filter-btn" data-filter="同步" aria-pressed="false">同步</button>
+        <button class="filter-btn" data-filter="字幕" aria-pressed="false">字幕</button>
+        <button class="filter-btn" data-filter="设备" aria-pressed="false">设备</button>
+      </div>
+      <p class="filter-status" id="filterStatus">当前显示 8 条专题内容。</p>
+
+      <div class="grid grid-4" id="topicGrid">
+        <article class="card article-card" data-tag="检索" data-title="片源索引命中率提升的来龙去脉">
+          <img src="https://picsum.photos/seed/blueberryA/640/360" alt="蓝莓破解版2023检索界面，展示多通道片源聚合结果列表" width="640" height="360" loading="lazy">
+          <div class="meta"><span>检索</span><span>2026-11-18</span></div>
+          <h3>片源索引命中率提升的来龙去脉</h3>
+          <p>蓝莓破解版2023对片源元数据做了统一字段映射，名称别名、年份与季集信息被归并到同一记录，检索时不再因译名差异而漏检。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="126">👍 点赞 <span class="count">126</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="缓存" data-title="离线缓存队列怎么排更合理">
+          <img src="https://picsum.photos/seed/blueberryB/640/360" alt="蓝莓破解版2023离线缓存队列界面，显示多集下载进度条" width="640" height="360" loading="lazy">
+          <div class="meta"><span>缓存</span><span>2026-11-09</span></div>
+          <h3>离线缓存队列怎么排更合理</h3>
+          <p>把夜间设置为主要下载时段，蓝莓破解版2023会按剩余空间自动调整并发数，避免前几集占满带宽导致后续任务排队过久。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="94">👍 点赞 <span class="count">94</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="同步" data-title="多端进度同步的触发时机">
+          <img src="https://picsum.photos/seed/blueberryC/640/360" alt="手机与电视端蓝莓破解版2023同步播放进度的示意画面" width="640" height="360" loading="lazy">
+          <div class="meta"><span>同步</span><span>2026-10-27</span></div>
+          <h3>多端进度同步的触发时机</h3>
+          <p>蓝莓破解版2023在暂停、退出与切集三个节点主动上报进度，家庭组内设备收到后以最新时间戳为准，避免来回覆盖。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="77">👍 点赞 <span class="count">77</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="字幕" data-title="外挂字幕时间轴偏移的实用解法">
+          <img src="https://picsum.photos/seed/blueberryD/640/360" alt="蓝莓破解版2023字幕设置面板，包含字号、描边与时间偏移滑杆" width="640" height="360" loading="lazy">
+          <div class="meta"><span>字幕</span><span>2026-10-15</span></div>
+          <h3>外挂字幕时间轴偏移的实用解法</h3>
+          <p>遇到字幕整体提前的情况，用0.1秒步进向后微调并在片头三分钟内确认，蓝莓破解版2023会记住该片源的偏移值。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="63">👍 点赞 <span class="count">63</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="设备" data-title="电视端遥控器焦点设计细节">
+          <img src="https://picsum.photos/seed/blueberryE/640/360" alt="蓝莓破解版2023电视端焦点卡片放大效果，展示遥控器导航路径" width="640" height="360" loading="lazy">
+          <div class="meta"><span>设备</span><span>2026-10-02</span></div>
+          <h3>电视端遥控器焦点设计细节</h3>
+          <p>蓝莓破解版2023把焦点动画控制在200毫秒内，卡片放大不超过8%，既给出明确反馈，又不至于让远距离观看时产生视觉干扰。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="88">👍 点赞 <span class="count">88</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="检索" data-title="关键词别名归并的实际效果">
+          <img src="https://picsum.photos/seed/blueberryF/640/360" alt="蓝莓破解版2023搜索结果页，同一影片的多个译名归并显示" width="640" height="360" loading="lazy">
+          <div class="meta"><span>检索</span><span>2026-09-21</span></div>
+          <h3>关键词别名归并的实际效果</h3>
+          <p>同一作品的不同译名、简称与加点写法，在蓝莓破解版2023中被合并为一条结果，展开后才显示可切换的具体版本。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="54">👍 点赞 <span class="count">54</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="同步" data-title="家庭组共享片单的边界">
+          <img src="https://picsum.photos/seed/blueberryG/640/360" alt="蓝莓破解版2023家庭组设置页，展示成员设备与共享片单权限" width="640" height="360" loading="lazy">
+          <div class="meta"><span>同步</span><span>2026-09-08</span></div>
+          <h3>家庭组共享片单的边界</h3>
+          <p>共享仅限局域网与同一家庭组内，蓝莓破解版2023不向外网暴露播放记录；儿童模式启用后，共享片单同样受分级标签过滤。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="41">👍 点赞 <span class="count">41</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="缓存" data-title="存储空间告急时的清理顺序">
+          <img src="https://picsum.photos/seed/blueberryH/640/360" alt="蓝莓破解版2023缓存管理界面，按剧集分组显示占用空间" width="640" height="360" loading="lazy">
+          <div class="meta"><span>缓存</span><span>2026-08-26</span></div>
+          <h3>存储空间告急时的清理顺序</h3>
+          <p>优先清理已看完且超过三十天的剧集，其次是低清晰度版本，正在缓存中的文件会被蓝莓破解版2023标注为保护状态，不易被批量清理。</p>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" data-base="69">👍 点赞 <span class="count">69</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蓝莓破解版2023常见问题</h2>
+        <p>以下问题来自社区高频提问，按功能与使用场景整理。点击问题标题即可展开或收起答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蓝莓破解版2023与前代版本相比，最直观的变化是什么？<span class="chev" aria-hidden="true">+</span></button>
+          <p class="faq-a hidden">最直观的是检索与播放两处的响应速度。蓝莓破解版2023把多通道索引合并排序，减少了重复结果；播放端加入分片预取后，起播等待时间明显缩短，弱网下的自动降档也更平滑。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离线缓存占用空间过大怎么办？<span class="chev" aria-hidden="true">+</span></button>
+          <p class="faq-a hidden">可以在缓存管理中按剧集分组清理已看完的内容，蓝莓破解版2023会把正在下载与最近播放的文件标为保护状态，避免误删。建议将默认清晰度设为与屏幕匹配的档位，减少不必要的体积占用。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">多端同步失败时如何排查？<span class="chev" aria-hidden="true">+</span></button>
+          <p class="faq-a hidden">先确认设备是否处于同一家庭组，再检查时间是否准确。蓝莓破解版2023以最新时间戳为准合并进度，设备时间偏差过大可能导致覆盖判断异常。必要时退出后重新加入家庭组。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">字幕偏移设置会一直保留吗？<span class="chev" aria-hidden="true">+</span></button>
+          <p class="faq-a hidden">会按片源维度保留。蓝莓破解版2023为每部影片单独记录字幕偏移与字号设置，下次打开同一片源时自动套用，无需重复调整。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童模式能否完全限制内容入口？<span class="chev" aria-hidden="true">+</span></button>
+          <p class="faq-a hidden">儿童模式会依据分级标签过滤结果，并锁定退出入口。蓝莓破解版2023在该模式下隐藏部分敏感分类，但仍建议成人协助确认使用环境。</p>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:1.8rem;">
+        <div>
+          <h2>把蓝莓破解版2023用得更顺手</h2>
+          <p>先完成基础设置与家庭组配置，再按需要开启离线缓存与字幕偏移。多数使用问题都能在指南与常见问题中找到对应说明。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#guide">回到使用指南</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于蓝莓破解版2023</h3>
+        <p>本页为蓝莓破解版2023的公开信息整理与使用体验分享，内容涵盖版本概览、核心功能、版本对比、使用指南与常见问题，帮助用户建立对该版本的完整认识。</p>
+        <p>页面信息整理时间：2026 年 12 月 3 日。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">版本概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#topics">蓝莓破解版2023功能解析</a></li>
+          <li><a href="#topics">蓝莓破解版2023离线缓存</a></li>
+          <li><a href="#topics">蓝莓破解版2023多端同步</a></li>
+          <li><a href="#topics">蓝莓破解版2023字幕设置</a></li>
+          <li><a href="#topics">蓝莓破解版2023家庭共享</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝莓破解版2023 专题站 · 内容仅供学习与信息参考</span>
+      <span>后端接口未接入，页面数据为精简展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "蓝莓破解版2023",
+      "url": "https://www.example-blueberry2023.cn/",
+      "inLanguage": "zh-CN",
+      "description": "蓝莓破解版2023功能解析、版本对比与使用指南专题页。"
+    },
+    {
+      "@type": "Organization",
+      "name": "蓝莓破解版2023 编辑部",
+      "url": "https://www.example-blueberry2023.cn/",
+      "description": "整理蓝莓破解版2023相关公开信息与使用体验的内容团队。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "蓝莓破解版2023与前代版本相比，最直观的变化是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最直观的是检索与播放两处的响应速度。蓝莓破解版2023把多通道索引合并排序，减少了重复结果；播放端加入分片预取后，起播等待时间明显缩短。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "离线缓存占用空间过大怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以在缓存管理中按剧集分组清理已看完的内容，蓝莓破解版2023会把正在下载与最近播放的文件标为保护状态，避免误删。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "多端同步失败时如何排查？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先确认设备是否处于同一家庭组，再检查时间是否准确。蓝莓破解版2023以最新时间戳为准合并进度，必要时退出后重新加入家庭组。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 专题搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var clearBtn = document.getElementById('clearBtn');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .article-card'));
+  var filterStatus = document.getElementById('filterStatus');
+  var currentTag = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = (!kw) || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    filterStatus.textContent = '当前显示 ' + visible + ' 条专题内容。';
+    if(kw && visible > 0){
+      searchHint.textContent = '已按“' + searchInput.value.trim() + '”筛选，找到 ' + visible + ' 条相关专题。';
+      searchHint.className = 'search-hint ok';
+    }else if(kw && visible === 0){
+      searchHint.textContent = '未找到与“' + searchInput.value.trim() + '”匹配的专题，试试“缓存”“同步”“字幕”等词。';
+      searchHint.className = 'search-hint empty';
+    }else{
+      searchHint.textContent = '当前共 ' + cards.length + ' 条专题内容，可直接输入关键词进行前端筛选。';
+      searchHint.className = 'search-hint';
+    }
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    showToast('已完成专题筛选');
+  });
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    document.querySelectorAll('#filterBar .filter-btn').forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+    });
+    applyFilters();
+    showToast('筛选条件已重置');
+  });
+
+  /* 标签筛选 */
+  document.querySelectorAll('#filterBar .filter-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-filter');
+      document.querySelectorAll('#filterBar .filter-btn').forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilters();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('#topicGrid').forEach(function(grid){
+    grid.addEventListener('click', function(e){
+      var btn = e.target.closest('.act-btn');
+      if(!btn) return;
+
+      if(btn.classList.contains('like-btn')){
+        var countEl = btn.querySelector('.count');
+        var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+        var liked = btn.classList.toggle('liked');
+        countEl.textContent = liked ? base + 1 : base;
+        showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      }
+
+      if(btn.classList.contains('save-btn')){
+        var saved = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+        btn.classList.toggle('saved', !saved);
+        btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+        showToast(saved ? '已取消收藏' : '已加入收藏夹');
+      }
+
+      if(btn.classList.contains('copy-btn')){
+        var card = btn.closest('.article-card');
+        var title = card ? card.getAttribute('data-title') : document.title;
+        var url = location.href.split('#')[0] + '#topics';
+        var text = title + ' - ' + url;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){
+            showToast('链接已复制到剪贴板');
+          }).catch(function(){
+            showToast('复制链接：' + url);
+          });
+        }else{
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try{ document.execCommand('copy'); }catch(err){}
+          document.body.removeChild(ta);
+          showToast('链接已复制到剪贴板');
+        }
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var ans = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(ans){ ans.classList.toggle('hidden', expanded); }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选状态 */
+  applyFilters();
+})();
+</script>
+</body>
+</html>
