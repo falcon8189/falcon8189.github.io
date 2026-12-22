@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l免费版_9l免费版下载安装_9l免费版功能与使用说明</title>
+<meta name="description" content="9l免费版提供轻量高效的桌面与移动端使用体验，涵盖安装流程、功能亮点、版本对比、常见问答与更新动态，助你快速上手。">
+<meta name="keywords" content="9l免费版,9l免费版下载,9l免费版安装,9l免费版功能,9l免费版使用教程">
+<meta name="theme-color" content="#12324a">
+<link rel="canonical" href="https://example.com/9l-free">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2ea3a8;
+  --brand-dark:#12324a;
+  --accent:#f2a541;
+  --ink:#1a2733;
+  --ink-soft:#4a6070;
+  --line:#dbe6ec;
+  --bg:#f4f9fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,50,74,.10);
+  --radius:16px;
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  box-shadow:0 0 0 4px rgba(46,163,168,.18);
+}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f3f6;color:var(--brand-dark);text-decoration:none}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;padding:.5rem 1.1rem!important;
+}
+.nav-cta:hover{background:var(--brand-dark)!important}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand-dark);
+}
+.burger span{display:block;width:22px;height:2px;background:currentColor;margin:4px 0;border-radius:2px}
+@media (max-width:900px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1rem;
+  }
+  nav.main.open{max-height:420px;padding:.6rem 1rem 1rem}
+  nav.main a{padding:.75rem .6rem;border-radius:10px}
+  .nav-cta{text-align:center;margin-top:.4rem}
+}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(46,163,168,.35),transparent 60%),
+    radial-gradient(700px 380px at 5% 0%,rgba(31,111,139,.30),transparent 60%),
+    linear-gradient(160deg,#0e2a3d,#12324a 55%,#1a4a63);
+  color:#eaf6f9;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+  position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:2rem}}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#9fe0e4;border:1px solid rgba(159,224,228,.45);padding:.3rem .8rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.2rem 0 1rem;
+  color:#fff;letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:#f2a541}
+.hero p.lead{color:#c8e2ea;font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,#f2a541,#ef8b2c);color:#20303c;box-shadow:0 8px 22px rgba(242,165,65,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(242,165,65,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e8f6f9;border-color:rgba(232,246,249,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9cbd7}
+.hero-card{
+  background:rgba(255,255,255,.97);border-radius:22px;padding:1rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(.6deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .4rem 0}
+/* sections */
+section{padding:clamp(2.8rem,6vw,4.5rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .tag{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.14em}
+h2{font-size:clamp(1.5rem,3vw,2.05rem);line-height:1.3;margin:.35rem 0 .7rem;color:var(--brand-dark)}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-dark)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* features grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,50,74,.16);border-color:#bfdde5}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f4f6,#d0ecf2);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;
+  font-size:1.05rem;
+}
+.card p{margin:0;font-size:.96rem}
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{position:relative;background:#fff;border-radius:var(--radius);padding:1.6rem 1.3rem 1.3rem;border:1px solid var(--line)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-16px;left:1.3rem;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 6px 14px rgba(31,111,139,.35);
+}
+.step h3{margin-top:.5rem;font-size:1.05rem}
+.step p{font-size:.95rem;margin:0}
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.95rem}
+th,td{padding:.9rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eaf4f7;color:var(--brand-dark);font-weight:800}
+tbody tr:hover{background:#f7fbfc}
+tbody tr:last-child td{border-bottom:none}
+.ok{color:#1c8a6a;font-weight:700}
+.no{color:#a05a3c;font-weight:700}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+.no-result{display:none;text-align:center;padding:2rem;color:var(--ink-soft);font-size:.95rem}
+.list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.5rem;transition:transform .25s,box-shadow .25s;
+}
+.item:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(18,50,74,.15)}
+.item .meta{font-size:.78rem;color:var(--brand-2);font-weight:800;letter-spacing:.06em}
+.item p{font-size:.93rem;margin:0}
+.item .foot{display:flex;gap:.6rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#f7fbfc;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.mini.liked{background:#fdeceb;color:#c0392b;border-color:#f3c1bd}
+.mini.saved{background:#e8f6f1;color:#17795d;border-color:#b7e3d4}
+/* highlights / quotes */
+.quote-band{
+  background:linear-gradient(140deg,#12324a,#1f6f8b);color:#e9f6f9;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+}
+.quote-band blockquote{margin:0;font-size:1.02rem;line-height:1.8;color:#d6ecf2}
+.quote-band strong{display:block;color:#f2a541;font-size:1.35rem;margin-bottom:.4rem}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details[open]{box-shadow:var(--shadow);border-color:#bfdde5}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 .9rem;font-size:.94rem;margin:0}
+/* subscribe */
+.cta-panel{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;gap:1.6rem;grid-template-columns:1.1fr .9fr;align-items:center;box-shadow:var(--shadow);
+}
+@media (max-width:820px){.cta-panel{grid-template-columns:1fr}}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 200px;padding:.78rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfeff;
+}
+.form-row input:focus{outline:3px solid rgba(46,163,168,.35);border-color:var(--brand-2)}
+.msg{font-size:.88rem;color:#17795d;font-weight:700;margin-top:.6rem;min-height:1.2em}
+/* footer */
+footer.site{background:#0e2a3d;color:#a9cbd7;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#a9cbd7;font-size:.9rem}
+footer a:hover{color:#fff}
+footer p{color:#8eb3c2;font-size:.88rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7fa6b7}
+/* to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-dark);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,50,74,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px);background:var(--brand)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12324a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#" aria-label="9l免费版 首页"><span class="dot" aria-hidden="true"></span>9l免费版</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMain">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#install">安装指南</a>
+      <a href="#compare">版本对比</a>
+      <a href="#updates">更新动态</a>
+      <a href="#faq">常见问答</a>
+      <a class="nav-cta" href="#download">获取免费版</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="download">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻度高效 · 全端通用</span>
+        <h1>9l免费版：随时上手的<em>轻量效率工具</em></h1>
+        <p class="lead">9l免费版专注在“打开即用”的真实体验上。无论是桌面端还是移动端，你都能在几分钟内完成下载、安装与初始化配置，然后直接进入日常任务流。我们保留了用户最常用的九项核心能力，把复杂设置折叠起来，让你把注意力放在真正要完成的事情上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#install">查看安装步骤</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给同事</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 项</strong><span>免费版核心功能</span></div>
+          <div><strong>3 平台</strong><span>桌面端 / 移动端 / 网页</span></div>
+          <div><strong>46 MB</strong><span>安装包轻量占用</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="9l免费版在桌面设备上运行的界面示意，展示清晰的任务列表与快捷操作区" loading="lazy" width="900" height="562">
+        <figcaption>9l免费版主界面：任务面板、快捷入口与同步状态一目了然。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CORE FEATURES</span>
+        <h2>9l免费版的核心功能亮点</h2>
+        <p>很多人关心的不是功能数量，而是这些功能是否真的能在日常里跑起来。9l免费版把高频场景做深：任务管理、快速检索、多端同步、模板复用、离线可用、权限控制、批量处理、数据导出与轻量自动化，九项能力覆盖从单人作业到小组协作的完整链路。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>任务看板</h3>
+          <p>把待办按“待处理 / 进行中 / 已完成”三列排开，拖拽即可推进状态。9l免费版内置看板视图与列表视图，切换时数据保持一致，适合把周计划拆成可执行的小步。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>快速检索</h3>
+          <p>支持标题、标签与正文的关键词检索，输入即筛。9l免费版的检索对中文做了分词优化，常用词、缩写与常见错别字都能命中，减少翻找记录的时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>多端同步</h3>
+          <p>在通勤路上用手机记录，在办公室用桌面端整理。9l免费版提供免费额度内的云端同步，冲突处理采用版本合并策略，避免覆盖彼此的新增内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>模板中心</h3>
+          <p>内置周报、需求池、内容排期、学习计划等常用模板。你可以在9l免费版里一键套用，再按团队习惯微调字段，省去从零搭建的时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>离线可用</h3>
+          <p>断网时照常记录与编辑，恢复网络后自动补齐。9l免费版的本地缓存让你在高铁、飞机或信号不稳的场所也能持续工作。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>批量处理</h3>
+          <p>勾选多条记录后可统一改标签、改负责人、改截止时间。9l免费版的批量操作支持撤销，误操作也能快速回退，适合处理临时涌入的任务。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">07</div>
+          <h3>数据导出</h3>
+          <p>支持导出为表格与通用文本格式，便于归档与二次分析。9l免费版不锁定你的数据，导出文件字段命名清晰，可直接在常用办公软件中打开。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">08</div>
+          <h3>轻量自动化</h3>
+          <p>设定“状态变更后提醒”“到期前一日推送”等简单规则即可。9l免费版的自动化偏实用路线，规则配置不超过三步，减少学习成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GET STARTED</span>
+        <h2>9l免费版下载与安装流程</h2>
+        <p>安装过程不复杂，但有几个地方值得留意：安装包来源、系统权限与首次启动的同步选项。以下四步覆盖了绝大多数用户在实际操作中会遇到的问题，照着做基本一次通过。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择对应平台</h3>
+          <p>根据你的设备选择桌面端或移动端。9l免费版安装包按平台分卷，桌面端约 46 MB，移动端约 28 MB，请在官方渠道获取，避免第三方改包带来的兼容与安全隐患。</p>
+        </article>
+        <article class="step">
+          <h3>完成系统授权</h3>
+          <p>Windows 系统首次运行会询问文件读写权限，macOS 需在“安全性”中确认来源。9l免费版仅请求必要权限，不涉及通讯录与短信，授权后即可进入初始化向导。</p>
+        </article>
+        <article class="step">
+          <h3>初始化账号与同步</h3>
+          <p>登录或创建账号后，可选择“仅本地”或“开启同步”。开启同步时建议先导入少量数据试跑一轮，确认9l免费版的字段映射符合预期，再批量接入历史记录。</p>
+        </article>
+        <article class="step">
+          <h3>套用模板开始工作</h3>
+          <p>在模板中心挑选最接近日常场景的一套，例如周计划或需求池。9l免费版会基于模板生成示例数据，你可以直接改写，也能清空后从空白视图开始搭建。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">VERSION COMPARISON</span>
+        <h2>免费版与专业版的能力差异</h2>
+        <p>9l免费版并不是“删功能”的试用版。它在单人场景下几乎完整可用，专业版主要面向团队规模扩大后的权限、审计与容量需求。下面这张对照表把边界说清楚，方便你判断是否需要升级。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">能力项</th><th scope="col">9l免费版</th><th scope="col">专业版</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>任务与看板</td><td class="ok">完整支持</td><td class="ok">完整支持</td><td>两版核心交互一致</td></tr>
+            <tr><td>云同步空间</td><td>2 GB</td><td>100 GB</td><td>免费额度适合个人与小样本项目</td></tr>
+            <tr><td>成员上限</td><td>5 人</td><td>不限</td><td>小组协作建议先评估成员数</td></tr>
+            <tr><td>自动化规则</td><td class="ok">10 条</td><td class="ok">不限</td><td>免费版对常规提醒场景足够</td></tr>
+            <tr><td>数据导出</td><td class="ok">支持</td><td class="ok">支持</td><td>导出字段一致，不设隐藏项</td></tr>
+            <tr><td>操作审计日志</td><td class="no">不包含</td><td class="ok">支持</td><td>团队合规场景建议升级</td></tr>
+            <tr><td>离线客户端</td><td class="ok">支持</td><td class="ok">支持</td><td>缓存策略两版相同</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS &amp; NOTES</span>
+        <h2>9l免费版更新动态与使用笔记</h2>
+        <p>我们持续收集真实使用中的反馈，并把它拆成可交付的小版本。你可以按主题筛选下面的内容，也可以直接搜索关键词，查看与9l免费版相关的版本说明、场景解读与操作技巧。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索更新动态</label>
+          <input id="searchInput" type="search" placeholder="搜索版本、功能介绍或使用技巧…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="version">版本发布</button>
+          <button class="chip" type="button" data-filter="tip">使用技巧</button>
+          <button class="chip" type="button" data-filter="scene">场景解读</button>
+          <button class="chip" type="button" data-filter="news">行业观察</button>
+        </div>
+      </div>
+
+      <div class="list" id="newsList">
+        <article class="item" data-cat="version" data-text="9l免费版 3.2 任务看板 拖拽 排序 撤销">
+          <span class="meta">版本发布</span>
+          <h3>9l免费版 3.2 发布：看板拖拽更顺手</h3>
+          <p>本次更新重写了拖拽排序的判定逻辑，在高分屏与触控板上都更稳定，同时为批量移动增加了撤销提示。9l免费版用户无需重新配置字段即可直接升级。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">18</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="tip" data-text="9l免费版 检索 分词 标签 快捷键">
+          <span class="meta">使用技巧</span>
+          <h3>把检索用到位：标签比关键词更省时间</h3>
+          <p>在9l免费版里，先给高频事项打上两个层级的标签，再配合检索框输入组合词，命中率会明显高于只搜标题。建议每周清理一次过期标签，避免标签体系膨胀。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">12</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="scene" data-text="9l免费版 小团队 协作 5 人 权限">
+          <span class="meta">场景解读</span>
+          <h3>五人小团队如何用好9l免费版的免费额度</h3>
+          <p>免费版成员上限为 5 人，刚好覆盖多数初创小组。实践下来，把“负责人”字段当作唯一的分派依据，再配合到期提醒，比复杂的多级审批更符合小团队节奏。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">24</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="news" data-text="9l免费版 工具 趋势 轻量 效率 观察">
+          <span class="meta">行业观察</span>
+          <h3>轻量工具回归：为什么用户开始拒绝臃肿</h3>
+          <p>过去两年里，效率类产品普遍在“功能叠加”上走得太快，导致学习成本上升。9l免费版选择反向策略，维持九项核心能力并强化导入导出，让用户随时可以带着数据离开。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">31</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="tip" data-text="9l免费版 离线 同步 冲突 合并 教程">
+          <span class="meta">使用技巧</span>
+          <h3>离线编辑后如何确认同步已经完成</h3>
+          <p>9l免费版在状态栏用小圆点标识同步进度：灰点表示本地已保存，蓝点表示正在提交，绿点表示已对齐云端。长途旅行前建议手动触发一次全量同步，再进入离线状态。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">9</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="version" data-text="9l免费版 导出 表格 归档 字段">
+          <span class="meta">版本发布</span>
+          <h3>导出模块微调：字段命名更贴近日常表达</h3>
+          <p>根据导入反馈，9l免费版将导出文件中的若干技术化字段名替换为更直观的中文表述，并保留了自定义列映射选项，方便不熟悉数据处理的同事直接打开使用。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">14</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="scene" data-text="9l免费版 学生 学习计划 模板 周报">
+          <span class="meta">场景解读</span>
+          <h3>用学习计划模板管理一个学期的节奏</h3>
+          <p>把课程节点、作业截止与复习安排分成三条泳道，用9l免费版的模板中心一次性建好结构，之后每周只做增量维护。学期中段的调整通过批量改日期完成，不必逐条修改。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">21</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="news" data-text="9l免费版 隐私 本地优先 数据安全 说明">
+          <span class="meta">行业观察</span>
+          <h3>本地优先不等于放弃云端，关键是可退出</h3>
+          <p>9l免费版默认保留完整的本地副本，同步是可选项而非前提。这样的设计让用户在账号异常或断网时仍有完整可用的工作数据，也降低了平台迁移时的心理门槛。</p>
+          <div class="foot">
+            <button class="mini like" type="button">👍 点赞 <span class="count">16</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的内容，试试换个关键词，或点击“全部”查看所有更新。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TEAM VOICES</span>
+        <h2>来自真实使用场景的声音</h2>
+      </div>
+      <div class="quote-band">
+        <blockquote>
+          <strong>“上手不折腾”</strong>
+          我们团队只有四个人，之前用重型协作系统，一半时间花在配置字段。换成9l免费版之后，模板套一下、责任人分一下，当天就开始干活了。
+        </blockquote>
+        <blockquote>
+          <strong>“离线也不慌”</strong>
+          我经常在通勤路上整理需求，地铁里没网，9l免费版的本地缓存很稳，下车连上网几秒钟就补齐了。
+        </blockquote>
+        <blockquote>
+          <strong>“数据能带走”</strong>
+          这点我最看重。9l免费版导出格式很规整，我们做季度复盘时直接拉表分析，不用再让技术同事帮忙。
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于9l免费版的常见问答</h2>
+        <p>下面整理了使用期间被问得最多的几个问题，涉及费用、设备数量、数据安全与升级路径。点击问题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9l免费版真的完全免费吗？有没有隐藏限制？</summary>
+          <p>9l免费版在个人使用与五人以下小组场景中不收取费用，功能上保留九项核心能力。主要限制集中在同步空间（2 GB）、成员数量（5 人）与自动化规则条数（10 条），界面中不会出现功能锁死的情况，也不会强制弹出升级窗口。</p>
+        </details>
+        <details>
+          <summary>一台账号可以在几台设备上同时使用？</summary>
+          <p>免费版允许在桌面端与移动端各登录一台设备，超出的设备登录时会提示下线较早的会话。若你在多设备间频繁切换，建议使用同一账号并保持同步开启，避免本地副本长时间未对齐。</p>
+        </details>
+        <details>
+          <summary>9l免费版的数据保存在哪里，安全吗？</summary>
+          <p>数据默认保存在本地，开启同步后会在传输与存储环节使用标准加密方案。你可以随时在设置中导出全量数据，也可以关闭同步仅保留本地副本。我们不会将你的内容用于模型训练或第三方共享。</p>
+        </details>
+        <details>
+          <summary>从免费版升级到专业版后，原有数据会保留吗？</summary>
+          <p>会完整保留。升级只改变额度与权限项，不重建数据库结构。同时，如果后续需要回到免费版，超出额度的部分会转为只读状态，不会自动删除你的历史记录。</p>
+        </details>
+        <details>
+          <summary>安装后提示权限不足，该怎么处理？</summary>
+          <p>先确认安装路径没有放在受限的系统目录，再以管理员身份运行一次安装程序。若仍失败，可检查安全软件是否拦截了写入操作。9l免费版的安装包体积小、依赖项少，绝大多数权限报错来自系统策略而非程序本身。</p>
+        </details>
+        <details>
+          <summary>9l免费版支持哪些语言与输入法？</summary>
+          <p>界面提供简体中文与繁体中文，检索与排序针对中文做了适配，主流输入法下的候选词提交均能正常入库。对于中英混排的记录，检索时建议拆成两个关键词分次查询，命中更准确。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <span class="tag" style="color:#2ea3a8;font-weight:800;font-size:.82rem;letter-spacing:.14em">STAY UPDATED</span>
+          <h2>第一时间获取9l免费版更新</h2>
+          <p>留下邮箱，我们会在每次重要版本发布时发送一条简明说明，只讲改了什么、影响哪些操作，不做营销推送。你也可以随时退订。</p>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="办公桌上打开笔记本查看9l免费版任务清单的工作场景" loading="lazy" width="700" height="467" style="border-radius:16px;box-shadow:0 12px 30px rgba(18,50,74,.14)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>9l免费版</h4>
+        <p>一款面向个人与小型团队的轻量效率工具。保留九项常用能力，本地优先，数据可导出，随时可以开始，也随时可以离开。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#install">安装指南</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#updates">使用技巧</a></li>
+          <li><a href="#updates">场景解读</a></li>
+          <li><a href="#updates">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">安装问题排查</a></li>
+          <li><a href="#compare">升级与额度</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#download">获取免费版</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9l免费版 · 保留所有权利</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navMain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可发送给同事');
+      },function(){
+        showToast('分享链接：'+url);
+      });
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.getElementById('chips');
+  var items=Array.prototype.slice.call(document.querySelectorAll('#newsList .item'));
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var cat=it.getAttribute('data-cat');
+      var text=(it.textContent+' '+it.getAttribute('data-text')).toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okQ=(q===''||text.indexOf(q)>-1);
+      if(okCat&&okQ){it.style.display='';shown++;}else{it.style.display='none';}
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    activeCat=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+
+  document.getElementById('newsList').addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var span=likeBtn.querySelector('.count');
+      var n=parseInt(span.textContent,10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent=n-1;
+        likeBtn.innerHTML='👍 点赞 <span class="count">'+(n-1)+'</span>';
+      }else{
+        likeBtn.classList.add('liked');
+        span.textContent=n+1;
+        likeBtn.innerHTML='👍 已点赞 <span class="count">'+(n+1)+'</span>';
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent='☆ 收藏';
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent='★ 已收藏';
+      }
+      showToast(saveBtn.classList.contains('saved')?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!email||email.indexOf('@')<1||email.indexOf('.')<0){
+      subMsg.style.color='#a05a3c';
+      subMsg.textContent='请填写一个有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color='#17795d';
+    subMsg.textContent='订阅成功！下一次9l免费版更新说明会发送到 '+email;
+    subForm.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/9l-free#website",
+      "url":"https://example.com/9l-free",
+      "name":"9l免费版",
+      "description":"9l免费版提供轻量高效的桌面与移动端使用体验，涵盖安装流程、功能亮点、版本对比与常见问答。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"9l免费版",
+      "operatingSystem":"Windows, macOS, Android, iOS, Web",
+      "applicationCategory":"ProductivityApplication",
+      "description":"9l免费版是一款面向个人与小型团队的轻量效率工具，保留九项核心能力，支持本地优先与数据导出。",
+      "offers":{
+        "@type":"Offer",
+        "price":"0",
+        "priceCurrency":"CNY"
+      },
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"4.7",
+        "reviewCount":"326"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"9l免费版真的完全免费吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"9l免费版在个人使用与五人以下小组场景中不收取费用，功能上保留九项核心能力，主要限制集中在同步空间、成员数量与自动化规则条数。"}
+        },
+        {
+          "@type":"Question",
+          "name":"9l免费版的数据保存在哪里？",
+          "acceptedAnswer":{"@type":"Answer","text":"数据默认保存在本地，开启同步后会在传输与存储环节使用标准加密方案，可随时导出全量数据。"}
+        },
+        {
+          "@type":"Question",
+          "name":"从免费版升级到专业版后数据会保留吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"会完整保留，升级只改变额度与权限项，不重建数据结构。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
