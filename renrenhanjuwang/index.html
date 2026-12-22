@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人韩剧网_韩剧在线观看高清资源_韩剧推荐排行片单</title>
+<meta name="description" content="人人韩剧网提供最新韩剧在线观看、高清韩剧资源与韩剧推荐排行，涵盖热播新剧、经典韩剧片单、演员资讯与追剧时间表，支持多端流畅观看。">
+<meta name="keywords" content="人人韩剧网,韩剧在线观看,韩剧推荐,韩剧资源,高清韩剧">
+<meta name="author" content="人人韩剧网">
+<meta property="og:title" content="人人韩剧网_韩剧在线观看高清资源_韩剧推荐排行片单">
+<meta property="og:description" content="人人韩剧网汇聚最新韩剧在线观看与高清资源，提供韩剧推荐排行、追剧日历与演员资讯，多端适配流畅体验。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5ca8;
+  --accent:#e8623f;
+  --accent-soft:#fdeee9;
+  --ink:#1d2333;
+  --ink-2:#495066;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,35,51,.08);
+  --shadow-lg:0 14px 40px rgba(29,35,51,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,.95rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,1.15rem + 1.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,1.05rem + .9vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
+p{margin:0 0 1em}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(43,58,103,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;padding:.55rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:clamp(1.05rem,1rem + .35vw,1.3rem);letter-spacing:.04em}
+.logo .mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),#f59d55);color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(232,98,63,.4);
+}
+.nav-toggle{
+  margin-left:auto;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+.main-nav{width:100%;display:none;padding:.4rem 0 .7rem}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:9px;color:#e9edfa;font-size:.94rem;transition:background .18s,color .18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.main-nav a.active{background:var(--accent);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#22304f 0%,#2b3a67 45%,#3f5ca8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.18;mix-blend-mode:luminosity;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:1.8rem;padding:clamp(2.2rem,1.4rem + 4vw,4rem) 0}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.25rem .75rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em;margin-bottom:.9rem;
+}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(232,98,63,.28)}
+.hero h1{margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd9cd}
+.hero-lead{color:#d7ddef;max-width:56ch;font-size:clamp(.98rem,.93rem + .3vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.68rem 1.3rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,98,63,.32);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,98,63,.42)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff;box-shadow:none}
+.btn.ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#c3cbe4}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,1.7rem + 2.4vw,3.8rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.6rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- toolbar ---------- */
+.toolbar{display:grid;gap:.8rem;margin-bottom:1.5rem}
+.toolbar-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa2b8}
+.search-box .ico{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:#8b93ab;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- shows grid ---------- */
+.shows{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.show{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.show:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c9d3ec}
+.show-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8ecf6}
+.show-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.show:hover .show-media img{transform:scale(1.06)}
+.show-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(43,58,103,.9);color:#fff;font-size:.74rem;
+  padding:.2rem .55rem;border-radius:999px;letter-spacing:.03em;
+}
+.show-tag.hot{background:var(--accent)}
+.show-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.show-body h3{margin:0;font-size:1.02rem}
+.show-meta{font-size:.82rem;color:#7d8`5a4;color:#7d85a4}
+.show-desc{font-size:.88rem;color:var(--ink-2);margin:.1rem 0 .2rem;flex:1}
+.show-actions{display:flex;gap:.4rem;align-items:center;margin-top:.3rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.34rem .7rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.icon-btn.saved{background:#e8f0ff;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* ---------- ranking list ---------- */
+.rank-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.rank-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem 1.1rem}
+.rank-card h3{display:flex;align-items:center;gap:.6rem;font-size:1.02rem;margin-bottom:.7rem}
+.rank-num{
+  width:26px;height:26px;flex:0 0 26px;border-radius:8px;display:grid;place-items:center;font-size:.8rem;
+  background:var(--brand);color:#fff;font-weight:700;
+}
+.rank-card.top .rank-num{background:var(--accent)}
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.rank-list li{display:flex;gap:.6rem;align-items:baseline;font-size:.92rem;color:var(--ink-2);padding-bottom:.5rem;border-bottom:1px dashed var(--line)}
+.rank-list li:last-child{border-bottom:0;padding-bottom:0}
+.rank-list b{color:var(--ink);font-weight:600;white-space:nowrap}
+
+/* ---------- guide / article ---------- */
+.guide-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.article-card h3{margin-bottom:.6rem}
+.article-card p:last-child{margin-bottom:0}
+.article-card .kicker{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.1em;display:block;margin-bottom:.35rem}
+.article-card .date{font-size:.8rem;color:#8b93ab;display:block;margin-top:.6rem}
+
+/* ---------- schedule table ---------- */
+.schedule-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:600;color:var(--ink);border-bottom:1px solid var(--line)}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);color:var(--ink-2)}
+th{background:#f0f3fa;color:var(--brand);font-weight:600;font-size:.85rem;letter-spacing:.03em}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;box-shadow:var(--shadow);transition:border-color .2s}
+details[open]{border-color:#c3cde8}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:700;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"–";transform:rotate(0deg)}
+details p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem}
+
+/* ---------- comments ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment-item{display:flex;gap:.8rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+.avatar{
+  width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;font-size:.9rem;
+}
+.comment-item .who{font-weight:600;font-size:.92rem}
+.comment-item .time{font-size:.78rem;color:#8b93ab;margin-left:.45rem;font-weight:400}
+.comment-item p{margin:.15rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.hidden{display:none!important}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1c2539;color:#b9c2d8;padding:clamp(2rem,1.5rem + 2vw,3rem) 0 1.4rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer .about{font-size:.9rem;max-width:46ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8c96b0;
+  display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:#1d2333;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .28s;pointer-events:none;
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- media queries ---------- */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .rank-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+  .nav-toggle{display:none}
+  .main-nav{display:block;width:auto;margin-left:auto;padding:0}
+  .main-nav ul{flex-direction:row;gap:.1rem}
+  .main-nav a{padding:.5rem .8rem;font-size:.88rem;white-space:nowrap}
+  .toolbar{grid-template-columns:1fr;align-items:center}
+  .shows{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+}
+@media (min-width:1024px){
+  .rank-grid{grid-template-columns:repeat(3,1fr)}
+  .guide-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .shows{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"人人韩剧网",
+  "url":"https://www.renrenhanju.example/",
+  "description":"人人韩剧网提供最新韩剧在线观看、高清韩剧资源与韩剧推荐排行，涵盖热播新剧、经典韩剧片单、演员资讯与追剧时间表。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"人人韩剧网",
+    "logo":"https://www.renrenhanju.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.renrenhanju.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="人人韩剧网 首页">
+      <span class="mark" aria-hidden="true">韩</span>
+      <span>人人韩剧网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">热播剧集</a></li>
+        <li><a href="#ranking">推荐排行</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#schedule">更新日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">剧迷讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>2026 冬季档同步更新</span>
+        <h1 id="heroTitle">人人韩剧网，追看<em>高清韩剧</em>的更轻松方式</h1>
+        <p class="hero-lead">从浪漫爱情到悬疑犯罪，人人韩剧网按题材、年份与口碑整理最新韩剧资源，配上每周更新日程与演员资讯，让你少翻页面、多看剧情。所有片单均由资深剧迷整理，支持搜索与标签筛选。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#hot">浏览热播剧集</a>
+          <a class="btn ghost" href="#schedule">查看更新日程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>在线韩剧资源</span></div>
+          <div class="stat"><b>36</b><span>每周更新剧集</span></div>
+          <div class="stat"><b>9</b><span>题材分类标签</span></div>
+          <div class="stat"><b>4.7</b><span>剧迷评分均值</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=900&q=60" alt="人人韩剧网剧集片单页面展示，包含韩剧海报与题材分类标签" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot shows -->
+  <section id="hot" class="band" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Hot Series</span>
+        <h2 id="hotTitle">热播韩剧在线观看推荐</h2>
+        <p>以下片单根据近三十天播放完成度、讨论热度与观众评分综合排序，题材标签可自由筛选，搜索框支持剧名与关键词即时过滤。点选「点赞」和「收藏」会即时记录你的偏好。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="search-box">
+            <span class="ico" aria-hidden="true">🔍</span>
+            <label for="showSearch" class="hidden">搜索韩剧片单</label>
+            <input id="showSearch" type="search" placeholder="搜索剧名、演员或题材，例如：悬疑、冬季档" autocomplete="off">
+          </div>
+          <span class="filter-count" id="filterCount" aria-live="polite">共 12 部韩剧</span>
+        </div>
+        <div class="toolbar-row">
+          <div class="chips" id="chipGroup" role="group" aria-label="题材标签筛选">
+            <button class="chip active" data-tag="全部">全部</button>
+            <button class="chip" data-tag="浪漫">浪漫</button>
+            <button class="chip" data-tag="悬疑">悬疑</button>
+            <button class="chip" data-tag="职场">职场</button>
+            <button class="chip" data-tag="家庭">家庭</button>
+            <button class="chip" data-tag="奇幻">奇幻</button>
+            <button class="chip" data-tag="动作">动作</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="shows" id="showGrid">
+
+        <article class="show" data-tags="浪漫 奇幻" data-title="雪夜与你同行 金泰梨 朴佑镇">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=60" alt="韩剧《雪夜与你同行》雪景海报，男女主角并肩走在冬夜街道" loading="lazy" width="600" height="375">
+            <span class="show-tag hot">热播</span>
+          </div>
+          <div class="show-body">
+            <h3>雪夜与你同行</h3>
+            <p class="show-meta">2026 冬季档 · 浪漫奇幻 · 16 集</p>
+            <p class="show-desc">首尔某个总在初雪夜停摆的街区，两位时间感知错位的主角反复相遇。剧本节奏克制，冬季氛围感极强。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="892" aria-pressed="false">👍 <span class="num">892</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="悬疑" data-title="镜中第七人 李宝英 崔宰赫">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="韩剧《镜中第七人》暗调悬疑剧照，雨夜城市街角的长镜头" loading="lazy" width="600" height="375">
+            <span class="show-tag">悬疑</span>
+          </div>
+          <div class="show-body">
+            <h3>镜中第七人</h3>
+            <p class="show-meta">2026 冬季档 · 犯罪悬疑 · 12 集</p>
+            <p class="show-desc">一桩旧案卷宗被反复篡改，调查记者与刑警在证词缝隙中寻找第七个人。反转密度高，适合一口气连看。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="1436" aria-pressed="false">👍 <span class="num">1436</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="职场" data-title="周五的提案 郑秀晶 姜河俊">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=60" alt="韩剧《周五的提案》办公室场景剧照，加班讨论方案的三位职场角色" loading="lazy" width="600" height="375">
+            <span class="show-tag">职场</span>
+          </div>
+          <div class="show-body">
+            <h3>周五的提案</h3>
+            <p class="show-meta">2026 秋季档 · 职场 · 16 集</p>
+            <p class="show-desc">广告公司提案组的四季，主打“不靠奇迹靠准备”的写实基调，对白犀利，职场细节被观众反复截图分析。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="614" aria-pressed="false">👍 <span class="num">614</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="家庭 浪漫" data-title="三月的旧餐桌 金海淑 柳真">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=600&q=60" alt="韩剧《三月的旧餐桌》家庭聚餐剧照，长桌旁三代人物微笑交谈" loading="lazy" width="600" height="375">
+            <span class="show-tag">家庭</span>
+          </div>
+          <div class="show-body">
+            <h3>三月的旧餐桌</h3>
+            <p class="show-meta">2026 秋季档 · 家庭温情 · 24 集</p>
+            <p class="show-desc">一家五口在老屋拆迁前最后一张全家宴，把二十年的误会一点点摆上桌。周末档家庭剧口碑代表。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="1052" aria-pressed="false">👍 <span class="num">1052</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="动作 悬疑" data-title="无声守门人 朴成雄 裴秀智">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=60" alt="韩剧《无声守门人》动作场景剧照，夜间巷战与追逃镜头" loading="lazy" width="600" height="375">
+            <span class="show-tag">动作</span>
+          </div>
+          <div class="show-body">
+            <h3>无声守门人</h3>
+            <p class="show-meta">2026 冬季档 · 动作悬疑 · 10 集</p>
+            <p class="show-desc">退役行动队员伪装成公寓保安，为追查消失的同事只留下一串门禁记录。动作设计干净，几乎无多余台词。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="778" aria-pressed="false">👍 <span class="num">778</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="浪漫" data-title="便利店第零夜 南柱赫 陈述雅">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=60" alt="韩剧《便利店第零夜》深夜便利店剧照，暖光橱窗前两人的对视" loading="lazy" width="600" height="375">
+            <span class="show-tag hot">高分</span>
+          </div>
+          <div class="show-body">
+            <h3>便利店第零夜</h3>
+            <p class="show-meta">2026 夏季档 · 都市浪漫 · 12 集</p>
+            <p class="show-desc">凌晨零点的便利店，一位夜班店员记住每个客人的习惯，也记住了那个总买同一款热饮的女生。轻松治愈。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="1687" aria-pressed="false">👍 <span class="num">1687</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="奇幻" data-title="借来的一天 金所泫 崔泰俊">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=600&q=60" alt="韩剧《借来的一天》奇幻场景剧照，晨雾中的旧车站与光斑" loading="lazy" width="600" height="375">
+            <span class="show-tag">奇幻</span>
+          </div>
+          <div class="show-body">
+            <h3>借来的一天</h3>
+            <p class="show-meta">2026 夏季档 · 奇幻爱情 · 14 集</p>
+            <p class="show-desc">咖啡馆老板可以把“一天”借给客人，代价是客人要留下最想忘掉的一段记忆。单元叙事，节奏明快。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="901" aria-pressed="false">👍 <span class="num">901</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="职场 悬疑" data-title="直播间的第九分钟 李帝勋 金多美">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=600&q=60" alt="韩剧《直播间的第九分钟》新闻直播控制室剧照，屏幕墙与值班编导" loading="lazy" width="600" height="375">
+            <span class="show-tag">职场</span>
+          </div>
+          <div class="show-body">
+            <h3>直播间的第九分钟</h3>
+            <p class="show-meta">2026 秋季档 · 新闻职场 · 16 集</p>
+            <p class="show-desc">晚间新闻第九分钟总会出现无法删改的插播画面，编导组必须在天亮前找到源头。信息量很大，适合二刷。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="833" aria-pressed="false">👍 <span class="num">833</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="家庭" data-title="山海道食堂 朴海俊 罗美兰">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=60" alt="韩剧《山海道食堂》美食剧照，海边小店热汤与配菜的俯拍画面" loading="lazy" width="600" height="375">
+            <span class="show-tag">家庭</span>
+          </div>
+          <div class="show-body">
+            <h3>山海道食堂</h3>
+            <p class="show-meta">2026 夏季档 · 美食治愈 · 12 集</p>
+            <p class="show-desc">海边小镇的单店食堂，每集一位客人带着心结来吃饭。配乐温和，食材特写拍摄细致，适合夜晚下饭。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="719" aria-pressed="false">👍 <span class="num">719</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="浪漫 家庭" data-title="第二十五个春天 孙艺珍 金志洙">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=60" alt="韩剧《第二十五个春天》剧照，向阳窗边翻看旧相册的中年女主角" loading="lazy" width="600" height="375">
+            <span class="show-tag">口碑</span>
+          </div>
+          <div class="show-body">
+            <h3>第二十五个春天</h3>
+            <p class="show-meta">2026 春季档 · 人生剧情 · 16 集</p>
+            <p class="show-desc">一位园艺师在四十岁那年重新学习生活，剧情讨论中年重启与家庭责任，情绪把控稳，长线评分走高。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="1120" aria-pressed="false">👍 <span class="num">1120</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="动作" data-title="国境线以西 张赫 林智妍">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=60" alt="韩剧《国境线以西》动作剧照，雪山公路上的车辆追逐画面" loading="lazy" width="600" height="375">
+            <span class="show-tag">动作</span>
+          </div>
+          <div class="show-body">
+            <h3>国境线以西</h3>
+            <p class="show-meta">2025 冬季档 · 动作冒险 · 12 集</p>
+            <p class="show-desc">边境运输队护送一件不明货箱，途中不断遭遇截击。实景拍摄比例高，追车戏在观众讨论区被反复提及。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="642" aria-pressed="false">👍 <span class="num">642</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tags="悬疑 奇幻" data-title="午夜剧场守夜人 柳承龙 全汝彬">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=60" alt="韩剧《午夜剧场守夜人》影片放映厅剧照，红色座椅与银幕光影" loading="lazy" width="600" height="375">
+            <span class="show-tag">新剧</span>
+          </div>
+          <div class="show-body">
+            <h3>午夜剧场守夜人</h3>
+            <p class="show-meta">2026 冬季档 · 悬疑奇幻 · 10 集</p>
+            <p class="show-desc">一座老影院午夜场只放映“未完成”的影片，守夜人需要替它们补上结局。单元剧形式，结尾单元尤其出彩。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" data-like="984" aria-pressed="false">👍 <span class="num">984</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Ranking</span>
+        <h2 id="rankTitle">人人韩剧网年度口碑排行</h2>
+        <p>排行数据来自剧迷评分、更新完成度与讨论活跃三项加权，分为爱情、悬疑、家庭与职场四条赛道，方便按心情选择当晚要看的剧集。</p>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-card top">
+          <h3><span class="rank-num">1</span>浪漫爱情赛道</h3>
+          <ul class="rank-list">
+            <li><b>便利店第零夜</b><span>都市烟火气与克制表白</span></li>
+            <li><b>雪夜与你同行</b><span>冬季限定氛围感</span></li>
+            <li><b>借来的一天</b><span>单元故事的温柔收束</span></li>
+            <li><b>第二十五个春天</b><span>中年情感的诚实表达</span></li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <h3><span class="rank-num">2</span>悬疑犯罪赛道</h3>
+          <ul class="rank-list">
+            <li><b>镜中第七人</b><span>证词博弈与多层反转</span></li>
+            <li><b>午夜剧场守夜人</b><span>奇想设定下的解谜</span></li>
+            <li><b>直播间的第九分钟</b><span>新闻现场的时间压力</span></li>
+            <li><b>无声守门人</b><span>极简台词的动作悬疑</span></li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <h3><span class="rank-num">3</span>家庭职场赛道</h3>
+          <ul class="rank-list">
+            <li><b>三月的旧餐桌</b><span>三代关系的细密铺陈</span></li>
+            <li><b>周五的提案</b><span>写实职场对话</span></li>
+            <li><b>山海道食堂</b><span>治愈系美食单元</span></li>
+            <li><b>国境线以西</b><span>实景动作冒险</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide articles -->
+  <section id="guide" class="band" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Watch Guide</span>
+        <h2 id="guideTitle">韩剧观看与选片指南</h2>
+        <p>第一次使用人人韩剧网？下面几篇指南把选片思路、更新节奏与观看体验都讲清楚了，读完再挑剧会省下不少时间。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="article-card">
+          <span class="kicker">选片思路</span>
+          <h3>按心情选韩剧：四类片单怎么挑</h3>
+          <p>如果只想放松，优先看生活流与美食题材，单集情绪起伏小；想动脑就选悬疑犯罪类，这类剧往往前两集埋线密集，建议片段式回看。冬天适合浪漫奇幻，画面与配乐都会更“冷”，夏天则更适合治愈系。把两类标签组合起来筛选，比逐个翻海报快得多。</p>
+          <span class="date">2026 年 11 月 28 日</span>
+        </article>
+        <article class="article-card">
+          <span class="kicker">更新节奏</span>
+          <h3>韩剧周播规律与追剧时间表</h3>
+          <p>韩国主流电视台的迷你剧多为一周两集，周五周六或周一周二播出，网络平台则常见一次性放出前半季。人人韩剧网的更新日程会标注首播日与完结周，提前把日历打开，就能避免反复刷新等待。遇到连更周，可以按“先看悬念重的一集，再补日常线”的顺序安排。</p>
+          <span class="date">2026 年 11 月 21 日</span>
+        </article>
+        <article class="article-card">
+          <span class="kicker">观看体验</span>
+          <h3>高清韩剧资源的画质与字幕选择</h3>
+          <p>清晰度与字幕样式直接影响观感。室内实景为主的剧集，选中等码率即可保证流畅；夜景与动作戏较多的作品，建议选择更高分辨率。字幕建议使用中韩双语，便于记住演员台词的语气与敬语层级，对理解人物关系很有帮助。播放前关闭自动选择，手动固定清晰度能减少中途抖动。</p>
+          <span class="date">2026 年 11 月 14 日</span>
+        </article>
+        <article class="article-card">
+          <span class="kicker">演员档案</span>
+          <h3>新锐演员与老戏骨的搭配看点</h3>
+          <p>近两年韩剧普遍采用“资深演员压阵、新锐主演挑大梁”的组合，家庭剧与悬疑剧尤其明显。看这类组合作品时，可以先关注配角群像的调度方式，再回到主线人物的动机变化，往往能更快进入剧情。人人韩剧网在每部剧的条目下都附了主要演员的作品年份线，方便顺藤摸瓜追老剧。</p>
+          <span class="date">2026 年 11 月 6 日</span>
+        </article>
+        <article class="article-card">
+          <span class="kicker">分区整理</span>
+          <h3>经典韩剧补看：从哪一部开始</h3>
+          <p>想补经典，建议按类型而非年份。先看一部高口碑生活剧建立对职业与家庭题材的熟悉感，再补一部犯罪悬疑理解韩剧的悬念结构，最后挑一部奇幻爱情。这样的顺序不容易在中间弃剧。人人韩剧网的片单会标注总集数与完结状态，补看时选已完结作品更省心。</p>
+          <span class="date">2026 年 10 月 29 日</span>
+        </article>
+        <article class="article-card">
+          <span class="kicker">社区互动</span>
+          <h3>剧迷讨论与剧情解析的正确打开方式</h3>
+          <p>看悬疑剧最怕被剧透。建议在条目页先看完更新集数，再看讨论区的解析。合理解析会指出线索出处，而不是只给结论。人人韩剧网的点赞与收藏会让你更早看到同好整理的长评，也可以在评论入口提交自己的观后观点。</p>
+          <span class="date">2026 年 10 月 18 日</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Schedule</span>
+        <h2 id="scheduleTitle">本周更新时间表</h2>
+        <p>下表为 2026 年 12 月第一周的剧集更新安排，韩剧资源条目会按电视台首播时间同步调整，提前收藏想看的剧就不会错过。</p>
+      </div>
+      <div class="schedule-wrap">
+        <table>
+          <caption>2026 年 12 月第 1 周韩剧更新安排</caption>
+          <thead>
+            <tr>
+              <th scope="col">播出日</th>
+              <th scope="col">剧集</th>
+              <th scope="col">更新集数</th>
+              <th scope="col">题材</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>周一 / 周二</td><td><b>周五的提案</b></td><td>第 11–12 集</td><td>职场</td><td>更新中</td></tr>
+            <tr><td>周一 / 周二</td><td><b>三月的旧餐桌</b></td><td>第 19–20 集</td><td>家庭</td><td>临近完结</td></tr>
+            <tr><td>周三</td><td><b>午夜剧场守夜人</b></td><td>第 5 集</td><td>悬疑奇幻</td><td>更新中</td></tr>
+            <tr><td>周四</td><td><b>山海道食堂</b></td><td>第 9 集</td><td>美食治愈</td><td>更新中</td></tr>
+            <tr><td>周五 / 周六</td><td><b>雪夜与你同行</b></td><td>第 7–8 集</td><td>浪漫奇幻</td><td>热播</td></tr>
+            <tr><td>周五 / 周六</td><td><b>镜中第七人</b></td><td>第 9–10 集</td><td>犯罪悬疑</td><td>热播</td></tr>
+            <tr><td>周六 / 周日</td><td><b>无声守门人</b></td><td>第 4–5 集</td><td>动作悬疑</td><td>新剧</td></tr>
+            <tr><td>周日</td><td><b>第二十五个春天</b></td><td>第 15 集</td><td>人生剧情</td><td>完结周</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">人人韩剧网常见问题</h2>
+        <p>关于资源更新、筛选与收藏的疑问都能在这里找到答案，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>人人韩剧网的剧集更新速度是怎样的？</summary>
+          <p>韩剧资源条目会在首播后按电视台节奏同步更新，通常每周固定两天各更新一集。遇到连更周或特别篇，会在更新日程表中单独标注。若某部剧出现调档，条目页会显示新的更新时间提示。</p>
+        </details>
+        <details>
+          <summary>搜索框和题材标签可以一起使用吗？</summary>
+          <p>可以。输入剧名、演员名或关键词后，再用题材标签做二次筛选，结果会同时满足两个条件。清空搜索框或点击「全部」标签即可恢复完整片单，筛选数量会在工具栏右侧实时更新。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏的数据会保存在哪里？</summary>
+          <p>点赞和收藏属于本机偏好记录，用于标记你看过的剧集和喜欢的题材，按钮状态会立即变化并显示交互反馈。关闭页面后再次访问，收藏状态可能重置，需要重新标记。</p>
+        </details>
+        <details>
+          <summary>如何找到已经完结的老剧？</summary>
+          <p>在搜索框输入年份或题材，或直接浏览排行板块下的分类列表。完结剧集不会出现在本周更新日程里，但片单条目会保留完整信息，包括总集数、首播档期与主要演员。</p>
+        </details>
+        <details>
+          <summary>观看时清晰度不稳定怎么办？</summary>
+          <p>建议先固定清晰度，避免自动切换带来的抖动；画面以夜景和动作戏为主的作品对带宽要求更高，可以在网络空闲时段观看。字幕样式也可以在播放前手动选择，中韩双语更便于理解台词语气。</p>
+        </details>
+        <details>
+          <summary>我想分享某部韩剧给朋友，有快捷方式吗？</summary>
+          <p>页面右下角提供返回顶部按钮方便长页面浏览。分享片单时，可以直接把当前页面的板块链接发给对方，例如热播剧集与更新日程都有独立锚点，打开后会直接定位到对应内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Community</span>
+        <h2 id="talkTitle">剧迷讨论区</h2>
+        <p>这里收录了近期整理的部分观众观点，点击下方按钮可展开更多长评。欢迎围绕剧情、演员与选片思路交流，请避免在标题中直接写出关键反转。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">雪</div>
+          <div>
+            <div class="who">雪夜观众<span class="time">2026-12-01</span></div>
+            <p>《雪夜与你同行》的冬季氛围确实做得好，停摆街区的设定让每一集都有可看的细节，配乐克制，不抢戏。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">镜</div>
+          <div>
+            <div class="who">悬疑老观众<span class="time">2026-11-29</span></div>
+            <p>《镜中第七人》建议先看更新集数再翻讨论区，证词之间的时间差是理解整条线索链的关键，二刷能发现很多伏笔。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">春</div>
+          <div>
+            <div class="who">春天补剧人<span class="time">2026-11-26</span></div>
+            <p>在人人韩剧网按标签筛家庭剧很方便，《三月的旧餐桌》和《山海道食堂》连着看，一个是叙事密度高，一个是节奏舒缓，交替着看不容易疲劳。</p>
+          </div>
+        </div>
+        <div class="comment-item extra hidden">
+          <div class="avatar" aria-hidden="true">夜</div>
+          <div>
+            <div class="who">午夜场常客<span class="time">2026-11-23</span></div>
+            <p>《午夜剧场守夜人》的单元结构很讨巧，每个未完成影片对应一种遗憾，最后两集把影院本身也写成了角色。</p>
+          </div>
+        </div>
+        <div class="comment-item extra hidden">
+          <div class="avatar" aria-hidden="true">职</div>
+          <div>
+            <div class="who">提案组观众<span class="time">2026-11-20</span></div>
+            <p>《周五的提案》几乎每一集都能找到可以截图收藏的对白，写实职场剧能拍到这种程度很少见，希望之后补看同类型作品。</p>
+          </div>
+        </div>
+        <div class="comment-item extra hidden">
+          <div class="avatar" aria-hidden="true">声</div>
+          <div>
+            <div class="who">动作片观众<span class="time">2026-11-17</span></div>
+            <p>《无声守门人》动作设计干净，台词少但不闷，公寓楼内的空间调度很有想法，喜欢紧凑节奏的可以优先试两集。</p>
+          </div>
+        </div>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center">
+          <button class="btn" id="moreComments" aria-expanded="false">展开更多讨论</button>
+          <button class="btn ghost" id="copyLink" style="background:#f0f3fa;color:var(--brand);border-color:var(--line);box-shadow:none">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>人人韩剧网</h3>
+      <p class="about">人人韩剧网是以韩剧在线观看与韩剧资源整理为核心的内容站点，持续更新热播新剧、经典韩剧片单、演员资讯与追剧日程，为观众提供结构清晰的选片参考。</p>
+    </div>
+    <div>
+      <h3>热门板块</h3>
+      <ul>
+        <li><a href="#hot">热播剧集片单</a></li>
+        <li><a href="#ranking">年度口碑排行</a></li>
+        <li><a href="#guide">韩剧观看指南</a></li>
+        <li><a href="#schedule">更新时间表</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>题材分类</h3>
+      <ul>
+        <li><a href="#hot">浪漫爱情韩剧</a></li>
+        <li><a href="#hot">悬疑犯罪韩剧</a></li>
+        <li><a href="#hot">家庭治愈韩剧</a></li>
+        <li><a href="#hot">职场题材韩剧</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用帮助</h3>
+      <ul>
+        <li><a href="#faq">常见问题解答</a></li>
+        <li><a href="#talk">剧迷讨论区</a></li>
+        <li><a href="#ranking">如何挑选片单</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 人人韩剧网 · 韩剧在线观看与资源整理平台</span>
+    <span>内容由剧迷编辑整理，仅供观看参考</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', !!match);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('showSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show'));
+  var countEl = document.getElementById('filterCount');
+  var grid = document.getElementById('showGrid');
+  var activeTag = '全部';
+  var emptyNote = document.createElement('div');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到匹配的韩剧，试试换个关键词，或点击「全部」标签查看完整片单。';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + (card.querySelector('h3') ? card.querySelector('h3').textContent : '') + ' ' + (card.querySelector('.show-desc') ? card.querySelector('.show-desc').textContent : '') + ' ' + (card.querySelector('.show-meta') ? card.querySelector('.show-meta').textContent : '');
+      var textAll = (title + ' ' + tags).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || textAll.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 部韩剧';
+    if(visible === 0){
+      if(!grid.contains(emptyNote)) grid.appendChild(emptyNote);
+    } else if(grid.contains(emptyNote)){
+      grid.removeChild(emptyNote);
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 3. 点赞 & 4. 收藏 状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      if(liked) toast('已点赞，感谢你的推荐');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，稍后可在片单中回看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 5. 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  var extras = Array.prototype.slice.call(document.querySelectorAll('.comment-item.extra'));
+  moreBtn.addEventListener('click', function(){
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(el){ el.classList.toggle('hidden', expanded); });
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多讨论' : '收起讨论';
+  });
+
+  /* 6. 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，快去分享给剧友吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 更新日程表行点击提示 */
+  document.querySelectorAll('tbody tr').forEach(function(tr){
+    tr.style.cursor = 'pointer';
+    tr.addEventListener('click', function(){
+      var name = tr.querySelector('b');
+      toast('已标记关注：' + (name ? name.textContent : '该剧集'));
+    });
+  });
+})();
+</script>
+</body>
+</html>
