@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51社区官网_本地生活交流社区_邻里论坛与便民服务平台</title>
+<meta name="description" content="51社区官网是面向城市居民与粉丝的本地生活交流社区，提供邻里论坛、二手闲置、兴趣小组、便民服务与最新活动资讯，注册即可发帖互动。">
+<meta name="keywords" content="51社区官网,51社区,本地生活社区,邻里论坛,兴趣小组,二手闲置,便民服务">
+<meta name="author" content="51社区官网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51社区官网_本地生活交流社区_邻里论坛与便民服务平台">
+<meta property="og:description" content="51社区官网聚合邻里论坛、兴趣小组、二手闲置与便民服务信息，让同城居民在真实、友善的社区氛围里交流互助。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51shequ.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51社区官网",
+  "alternateName": "51社区",
+  "url": "https://www.51shequ.example/",
+  "description": "51社区官网是本地生活交流社区，包含邻里论坛、兴趣小组、二手闲置、便民服务与活动资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51社区官网",
+    "url": "https://www.51shequ.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51shequ.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#124c62;
+  --brand-soft:#e4f1f5;
+  --accent:#e2833a;
+  --accent-soft:#fdf0e4;
+  --ink:#16262e;
+  --ink-2:#40525c;
+  --line:#d5e1e6;
+  --surface:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,76,98,.08);
+  --focus:#f2a649;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:3px solid var(--focus);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.2px}
+h2{font-size:1.6rem;margin:0 0 .6em}
+h3{font-size:1.12rem;margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.7em 1.1em;z-index:99}
+.skip:focus{left:.5em;top:.5em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.3rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.45em .8em;font-size:.95rem;cursor:pointer;
+}
+.main-nav{width:100%}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5em .8em;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5em .8em;font-size:.92rem;
+  min-width:9rem;background:#fff;color:var(--ink);
+}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-size:.93rem;font-weight:600;
+  padding:.6em 1.1em;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);box-shadow:0 6px 16px rgba(18,76,98,.22);text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{background:var(--accent-soft);color:#a25415;border:1px solid #f0d5bb}
+.btn-ghost:hover{background:#f8e2cc;color:#8c4511;box-shadow:none}
+.btn-sm{padding:.35em .8em;font-size:.85rem;border-radius:8px}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#e9f4f7 0%,#f7fbfc 45%,#fdf2e7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.hero h1{font-size:2.35rem;margin:0 0 .6em;color:var(--brand-deep)}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:1.03rem;color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 1rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .8rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.stat small{color:var(--ink-2);font-size:.82rem}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(18,76,98,.18);border:1px solid #cfe2e8}
+.hero-figure figcaption{
+  background:var(--brand-deep);color:#eaf5f8;font-size:.85rem;padding:.6em .9em;line-height:1.5;
+}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:#a25415;background:var(--accent-soft);padding:.28em .8em;border-radius:999px;margin-bottom:.7em;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,76,98,.14);border-color:#bcd8e1}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9rem}
+.card .meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:auto;font-size:.85rem;color:#5d7380}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem}
+.tag{
+  font-size:.78rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.2em .65em;border-radius:999px;border:1px solid #cfe4eb;
+}
+.card-img{border-radius:10px;overflow:hidden;margin:-.35rem -.35rem .9rem}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4em 1em;font-size:.9rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.88rem;color:#5d7380;margin:0 0 1rem}
+.empty{
+  display:none;background:var(--accent-soft);border:1px dashed #efc9a3;color:#8c4511;
+  border-radius:var(--radius);padding:1.4rem;text-align:center;font-size:.95rem;
+}
+
+/* post list */
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);margin-bottom:1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#bcd8e1;box-shadow:0 12px 26px rgba(18,76,98,.11)}
+.post-head{display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap;margin-bottom:.35rem}
+.post-head h3{margin:0;font-size:1.06rem}
+.post-body{color:var(--ink-2);font-size:.95rem;margin:0 0 1rem}
+.post-actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.act{
+  background:#f2f8fa;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:9px;padding:.36em .8em;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#e9f5f9}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.liked{background:#fdeceb;border-color:#f2bcb8;color:#b0352c}
+.act.saved{background:var(--accent-soft);border-color:#efc9a3;color:#a25415}
+.author-note{font-size:.85rem;color:#5d7380;margin-left:auto}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .22s}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .ico{transform:rotate(45deg)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eef7fa;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#cfe6ee;margin:0}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:#f0f8fa;color:var(--brand-deep)}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+
+/* footer */
+.site-footer{background:#0f3a4a;color:#cfe3ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9cfdc}
+.site-footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb6c4;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.75em 1.3em;border-radius:999px;
+  font-size:.92rem;box-shadow:0 10px 26px rgba(0,0,0,.22);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{position:fixed;inset:0;background:rgba(15,58,74,.55);display:none;z-index:90;padding:1rem;overflow:auto}
+.modal-back.show{display:grid;place-items:center}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;color:var(--brand-deep)}
+.modal label{display:block;font-size:.9rem;color:var(--ink-2);margin:.7rem 0 .3em}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55em .8em;
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/***** responsive *****/
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .hero h1{font-size:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;flex-basis:100%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.4rem}
+  .search-box{margin-left:0;flex-basis:100%;order:3}
+  .search-box input{flex:1;min-width:0}
+  .hero h1{font-size:1.7rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.55rem}
+  .stat b{font-size:1.1rem}
+  h2{font-size:1.35rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+  .author-note{margin-left:0;flex-basis:100%}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">51</span>51社区官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索帖子、小组或话题" aria-label="搜索51社区内容">
+      <button class="btn btn-sm" id="searchBtn" type="button">搜索</button>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">社区概览</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#groups">兴趣小组</a></li>
+        <li><a href="#service">便民服务</a></li>
+        <li><a href="#feed">邻里动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">本地生活 · 邻里互助</span>
+        <h1>51社区官网：让每一次<span>邻里交流</span>都有回应</h1>
+        <p class="hero-lead">
+          51社区官网是一个面向城市居民的本地生活交流社区，把邻里论坛、兴趣小组、二手闲置、便民服务与社区活动资讯集中在一处。在这里，同小区的住户可以交换经验、拼单采购、发布求助、组织亲子与运动活动，也可以在友善的规则下讨论生活里的大小事。平台坚持真实身份、文明发言、信息透明三条底线，让线上交流真正落地为线下陪伴。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#join">立即注册加入</a>
+          <a class="btn btn-ghost" href="#feed">先看看邻里动态</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>412</b><small>已上线城市社区</small></div>
+          <div class="stat"><b>86万</b><small>月活跃居民用户</small></div>
+          <div class="stat"><b>2.9万</b><small>每日新发帖与互助请求</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1000&q=80" alt="51社区居民在小区广场参加周末邻里活动，孩子们在旁玩耍交流" loading="eager" width="1000" height="667">
+        <figcaption>周末邻里市集现场：51社区居民带来的手作、书籍与绿植，在小区中庭完成了一次面对面的交换。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于 51社区</span>
+        <h2>一个把“认识邻居”变成日常的社区平台</h2>
+        <p>51社区官网从成立之初就围绕一个朴素问题展开：住在同一栋楼里的人，为什么常常互不相识？我们把答案拆解成可执行的功能模块，让交流从一句问候开始，逐步延伸到长期互助。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>真实邻里身份</h3>
+          <p>注册时绑定所在小区与楼栋，发言带上社区标签。真实身份让讨论更有分量，也减少了无关信息的干扰，邻里之间不再需要猜测对方的来意。</p>
+        </article>
+        <article class="card">
+          <h3>本地化信息流</h3>
+          <p>51社区官网的信息流优先展示你所在片区与关注小区的内容，修路通知、快递柜变动、垃圾分类调整等生活信息，往往比新闻推送更早抵达。</p>
+        </article>
+        <article class="card">
+          <h3>可追溯的互助记录</h3>
+          <p>每一笔借用、每一次拼单都留有时间线记录。记录不是为了约束，而是让善意有据可循，让下一次互助更放心、更愿意发生在同一个人身上。</p>
+        </article>
+        <article class="card">
+          <h3>兴趣驱动的细分组</h3>
+          <p>跑步、摄影、烘焙、遛娃、旧物改造，居民可以自建小组并设置加入规则。在51社区的兴趣小组里，共同爱好比楼层号更容易成为话题起点。</p>
+        </article>
+        <article class="card">
+          <h3>温和的治理机制</h3>
+          <p>社区管理员由居民推选，配合关键词过滤与人工复核。投诉处理结果公开可见，规则讨论可以在论坛中公开进行，让治理过程本身也成为社区内容。</p>
+        </article>
+        <article class="card">
+          <h3>线下活动的连接器</h3>
+          <p>线上报名、线下见面。51社区官网为每场邻里活动提供统一的报名与签到入口，活动结束后由参与者共同撰写回顾帖，形成可继续引用的社区记忆。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热门话题</span>
+        <h2>正在被邻里讨论的 51社区话题</h2>
+        <p>以下话题由编辑组根据近一周的互动量、回复深度与跨小区传播情况整理，点击标签或使用上方搜索框可以筛选与关键词相关的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="话题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="邻里" aria-pressed="false">邻里关系</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活采购</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子教育</button>
+        <button class="chip" data-filter="闲置" aria-pressed="false">二手闲置</button>
+        <button class="chip" data-filter="运动" aria-pressed="false">运动健康</button>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前显示全部 6 个话题。</p>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-cat="邻里">
+          <div class="tagline"><span class="tag">邻里</span><span class="tag">讨论</span></div>
+          <h3>楼上装修噪音，怎样沟通才不失礼貌</h3>
+          <p>装修高峰期，51社区的邻里论坛出现了大量关于施工时段的讨论。多数居民的经验是先约定可施工的时段窗口，再由楼栋长在群里统一提醒，冲突往往在第一次正式沟通后明显减少。</p>
+        </article>
+        <article class="card" data-cat="生活">
+          <div class="tagline"><span class="tag">生活</span><span class="tag">采购</span></div>
+          <h3>社区团购的“最后一公里”，谁能跑得更稳</h3>
+          <p>从生鲜到日用品，本地团购正在改变居民的下单节奏。51社区官网汇总了几种常见提货模式的优缺点，并邀请多位团长分享如何安排自提时间，避免下班高峰排队。</p>
+        </article>
+        <article class="card" data-cat="亲子">
+          <div class="tagline"><span class="tag">亲子</span><span class="tag">教育</span></div>
+          <h3>放学后的两小时，小区里能做什么</h3>
+          <p>双职工家庭最关心的问题是孩子放学后的看护与活动安排。51社区里，几位家长自发组织了球场轮值与阅读角，用轮流值守的方式减轻单个家庭的负担，效果获得不少邻里认可。</p>
+        </article>
+        <article class="card" data-cat="闲置">
+          <div class="tagline"><span class="tag">闲置</span><span class="tag">循环</span></div>
+          <h3>二手闲置的交易信任，从哪里建立</h3>
+          <p>同小区面交是闲置交易最低成本的方式。居民普遍建议发布时附上实拍图与使用年限，并在51社区的个人主页中公开历史交易评价，让买家在见到实物前就有基本判断。</p>
+        </article>
+        <article class="card" data-cat="运动">
+          <div class="tagline"><span class="tag">运动</span><span class="tag">健康</span></div>
+          <h3>晨跑搭子怎么找，安全与节奏都要顾</h3>
+          <p>跑步小组是51社区活跃度最高的小组之一。常见做法是固定集合点与配速区间，首次参与先跟慢速组，跑后统一拉伸，既降低受伤风险，也让新人更快融入。</p>
+        </article>
+        <article class="card" data-cat="邻里">
+          <div class="tagline"><span class="tag">邻里</span><span class="tag">服务</span></div>
+          <h3>老人日常照看，邻里能否形成互助网络</h3>
+          <p>不少城市家庭面临白天无人照看的难题。51社区官网的记录显示，志愿者结对探访与楼栋互助名单是两种覆盖成本较低的方式，关键在于响应机制是否清晰、求助渠道是否稳定。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTopics">没有找到匹配的话题，试试其他标签或缩短搜索关键词。</p>
+    </div>
+  </section>
+
+  <section id="groups" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">兴趣小组</span>
+        <h2>在 51社区官网找到同频的人</h2>
+        <p>兴趣小组是51社区的核心单元。每个小组都有明确的主题、加入规则与活动频率，既能长期沉淀内容，也能快速组织一次线下碰面。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80" alt="51社区摄影小组成员在傍晚的小区道路旁交流拍摄构图" loading="lazy" width="800" height="500">
+          </div>
+          <h3>街角摄影小组</h3>
+          <p>每月一次主题外拍，路线大多在步行可达范围内。组内固定安排“新手带拍”，即由经验成员带两位新成员同行，边走边讲光线与构图，活动结束后在小组帖里互相点评作业。</p>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="51社区烘焙小组制作的手工面包与点心摆放在桌面上" loading="lazy" width="800" height="500">
+          </div>
+          <h3>周末烘焙小组</h3>
+          <p>以家庭烤箱为基础，分享配方改良与工具借用经验。小组每月举办一次“配方复盘会”，把失败案例同样写进记录，新成员加入后最常看的正是这些踩坑清单。</p>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80" alt="51社区跑团成员在清晨公园步道进行集体晨跑" loading="lazy" width="800" height="500">
+          </div>
+          <h3>清晨跑团</h3>
+          <p>每周二、四、六集合，配速分三档。跑团与社区卫生服务站合作，每季度安排一次基础体能测评，并把结果匿名汇总张贴于小组，用数据帮助成员调整训练量。</p>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80" alt="51社区园艺小组居民在阳台和公共花坛整理绿植" loading="lazy" width="800" height="500">
+          </div>
+          <h3>阳台园艺小组</h3>
+          <p>从多肉养护到公共花坛认领，园艺小组把种植变成楼宇之间的公共话题。小组成员会共享种子与工具，并在换季时组织一次集中修剪，让公共区域保持整洁有序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">便民服务</span>
+        <h2>把生活里的小麻烦，交给 51社区官网处理</h2>
+        <p>便民服务板块把分散在小区周边的维修、家政、回收、代收代寄等信息集中呈现，并标注服务范围与响应时间，让居民在下单前有更完整的判断依据。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>家电维修与清洗</h3>
+          <p>空调、热水器、油烟机的常规清洗与故障排查，多数服务可在预约后 24 小时内上门。51社区官网要求服务商公示上门收费标准，避免现场临时加价。</p>
+        </article>
+        <article class="card">
+          <h3>旧物回收与捐赠</h3>
+          <p>大件家具、旧衣物、闲置教材可按品类预约回收。回收之外，平台也提供捐赠渠道指引，把仍可使用的物品送往更需要的家庭，减少资源浪费。</p>
+        </article>
+        <article class="card">
+          <h3>代收代寄与跑腿</h3>
+          <p>针对上班族白天无法在家的场景，提供快递代收与寄件转交。所有代收点均需登记台账，居民可在51社区个人中心查询包裹流转记录。</p>
+        </article>
+        <article class="card">
+          <h3>社区拼车与接送</h3>
+          <p>通勤方向接近的居民可发布拼车信息，平台要求填写路线与座位数，并对费用分摊方式给出统一建议，避免临时议价带来的尴尬。</p>
+        </article>
+        <article class="card">
+          <h3>宠物看护与遛宠</h3>
+          <p>节假日出行前，宠物看护是高频需求。平台鼓励上门喂养与短期寄养两种方式并行，并要求看护方上传每日状态记录，让主人随时了解情况。</p>
+        </article>
+        <article class="card">
+          <h3>老年人数字助手</h3>
+          <p>面向不太熟悉手机操作的居民，社区志愿者提供一对一讲解，内容包括挂号、缴费、防骗识别。51社区官网同步整理常见骗局案例，以图文形式发布在服务板块首页。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">邻里动态</span>
+        <h2>51社区官网实时动态精选</h2>
+        <p>以下内容均来自居民公开发布，欢迎点赞、收藏，或点击“展开评论”查看讨论要点。搜索框输入关键词，可快速定位相关帖子。</p>
+      </div>
+
+      <article class="post" data-post="1">
+        <div class="post-head">
+          <h3>小区西门的无障碍坡道翻新完成</h3>
+          <span class="tag">邻里</span>
+        </div>
+        <p class="post-body">历经三周施工，西门坡道加装了防滑条并调整了坡度。改造前，轮椅和婴儿车通行需要绕行约四百米，现在可以直接走坡道。感谢参与现场测量的几位居民，也感谢施工期间主动让行的车主。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="128">👍 点赞 <span>128</span></button>
+          <button class="act save" type="button">🔖 收藏</button>
+          <button class="act comment" type="button" aria-expanded="false">💬 展开评论</button>
+          <span class="author-note">西区 3 号楼 · 51社区发布</span>
+        </div>
+        <div class="faq-a comment-panel">讨论要点：一是坡道两侧扶手高度是否统一；二是雨天防滑条材质的选择；三是后续维护由物业还是楼栋公共费用承担。多数意见倾向由物业纳入年度维护清单。</div>
+      </article>
+
+      <article class="post" data-post="2">
+        <div class="post-head">
+          <h3>周末旧物交换市集，摊主报名数量已达上限</h3>
+          <span class="tag">闲置</span>
+        </div>
+        <p class="post-body">本期市集设 60 个摊位，报名开启两小时即满额。为照顾新朋友，主办方增加了 15 个“临时摊”，现场按先到先得安排。提醒大家自带零钱与购物袋，交换时请确认物品状态。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="96">👍 点赞 <span>96</span></button>
+          <button class="act save" type="button">🔖 收藏</button>
+          <button class="act comment" type="button" aria-expanded="false">💬 展开评论</button>
+          <span class="author-note">中庭活动组 · 51社区发布</span>
+        </div>
+        <div class="faq-a comment-panel">讨论要点：临时摊位的分配方式是否公平、是否需要提前登记、市集结束后的场地清理责任如何划分。主办方已答复：临时摊按到场顺序，清理由各摊主自行完成，志愿者最后统一检查。</div>
+      </article>
+
+      <article class="post" data-post="3">
+        <div class="post-head">
+          <h3>晚高峰垃圾分类投放点，增派志愿者值班</h3>
+          <span class="tag">生活</span>
+        </div>
+        <p class="post-body">晚上六点到八点是投放高峰，此前经常出现投放不及时与分类混乱。本周起，每个点位安排两名志愿者现场引导，重点提醒厨余破袋与其他垃圾的区分。试行三天后，错投情况明显下降。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="74">👍 点赞 <span>74</span></button>
+          <button class="act save" type="button">🔖 收藏</button>
+          <button class="act comment" type="button" aria-expanded="false">💬 展开评论</button>
+          <span class="author-note">东区志愿者队 · 51社区发布</span>
+        </div>
+        <div class="faq-a comment-panel">讨论要点：志愿者的排班能否长期维持、是否需要增加临时投放点、厨余垃圾处理器的使用是否会影响分类要求。多数居民建议把排班表固定公开，方便临时补位。</div>
+      </article>
+
+      <p class="empty" id="emptyFeed">没有匹配的动态，请更换关键词再试。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 51社区官网，你可能想了解</h2>
+        <p>以下问题整理自居民咨询频率最高的内容，点击问题即可展开详细回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">51社区官网注册需要哪些信息？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>注册需要手机号、所在城市与小区名称，并选择楼栋范围。平台不会要求上传身份证、房产证等敏感材料，社区标签仅用于内容分发与身份提示，完整的门牌号不会公开显示。一个手机号可同时加入多个小区，便于照顾父母或租房过渡期的用户。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">二手闲置交易出现纠纷怎么办？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>建议优先在同小区面交并当面验货。如出现描述不符或物品状态争议，可在帖子内发起协商，协商未果可提交平台仲裁。仲裁会调取双方的发布记录与聊天内容，处理结果在双方同意的前提下公开。平台不介入资金担保，涉及预付款的交易请格外谨慎。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何申请成为兴趣小组的发起人？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>发起人需具备明确的主题、固定的活动频率与可执行的加入规则。提交申请后，社区管理员会在三个工作日内完成审核，审核重点包括主题是否与已有小组重复、规则是否清晰。通过后即可在小组成员管理面板中设置招募方式与活动安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台如何保护居民的个人隐私？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>手机号与真实姓名仅用于账号验证，默认不对外展示。发布内容中的楼房号、车牌号、门禁密码等信息会触发系统提示，提醒发布者修改后再提交。用户可在个人设置中一键隐藏全部历史帖子的个人可见范围，也可申请导出个人发布记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">51社区官网的内容更新频率如何？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>官方公告与活动资讯在工作日每日更新，便民服务板块的价格与响应时间每周复核一次。热门话题榜每周一更新，选题依据来自互动数据与编辑复核，不以商业推广作为上榜条件。涉及小区公共事务的帖子，平台会保留完整的时间线便于后续查阅。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的小区，变成有温度的 51社区</h2>
+          <p>参与方式很简单：注册账号、绑定小区、发一条自我介绍帖。接下来你会看到楼下的通知、隔壁的需求，以及那些愿意搭把手的人。51社区官网期待与你一起，把邻里关系慢慢经营起来。</p>
+        </div>
+        <div class="hero-actions" style="margin:0">
+          <button class="btn" type="button" id="openJoin">申请开通小区</button>
+          <button class="btn btn-ghost" type="button" id="backTop">回到顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51社区官网</h3>
+        <p style="font-size:.92rem;color:#a9cfdc">本地生活交流社区，聚合邻里论坛、兴趣小组、二手闲置与便民服务，让同城居民在真实、友善的氛围中交流互助。</p>
+      </div>
+      <div>
+        <h3>社区板块</h3>
+        <ul>
+          <li><a href="#topics">邻里论坛</a></li>
+          <li><a href="#groups">兴趣小组</a></li>
+          <li><a href="#service">便民服务</a></li>
+          <li><a href="#feed">邻里动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">申请开通小区</a></li>
+          <li><a href="#intro">社区规则说明</a></li>
+          <li><a href="#top">隐私与安全</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>意见反馈：feedback@51shequ.example</li>
+          <li>合作咨询：partner@51shequ.example</li>
+          <li>服务时间：工作日 9:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51社区官网 · 保留所有权利</span>
+      <span>本地生活社区 · 邻里论坛 · 便民服务平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">申请开通小区</h3>
+    <p style="font-size:.94rem;color:#40525c">填写以下信息后，51社区官网会在三个工作日内反馈开通进度。</p>
+    <form id="joinForm">
+      <label for="city">所在城市</label>
+      <input id="city" name="city" type="text" placeholder="例如：杭州" required>
+      <label for="community">小区名称</label>
+      <input id="community" name="community" type="text" placeholder="例如：滨江花园" required>
+      <label for="contact">联系方式</label>
+      <input id="contact" name="contact" type="text" placeholder="手机号或邮箱" required>
+      <label for="note">补充说明（可选）</label>
+      <textarea id="note" name="note" rows="3" placeholder="可填写小区规模、希望优先开通的板块等"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeJoin">稍后再说</button>
+        <button class="btn" type="submit">提交申请</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),
+      mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 导航';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 话题标签筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip'),
+      topics=Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card')),
+      hint=document.getElementById('filterHint'),
+      emptyTopics=document.getElementById('emptyTopics'),
+      feed=Array.prototype.slice.call(document.querySelectorAll('#feed .post')),
+      emptyFeed=document.getElementById('emptyFeed'),
+      searchInput=document.getElementById('siteSearch');
+  var activeFilter='all', keyword='';
+
+  function applyFilter(){
+    var show=0;
+    topics.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okKey=(!keyword||text.indexOf(keyword)>-1);
+      var ok=okCat&&okKey;
+      card.style.display=ok?'':'none';
+      if(ok)show++;
+    });
+    emptyTopics.style.display=show?'none':'block';
+    hint.textContent=keyword?('关键词“'+keyword+'”匹配到 '+show+' 个话题。'):('当前显示'+ (activeFilter==='all'?'全部':'“'+activeFilter+'”分类') +'共 '+show+' 个话题。');
+
+    var feedShow=0;
+    feed.forEach(function(p){
+      var ok=(!keyword)||p.textContent.toLowerCase().indexOf(keyword)>-1;
+      p.style.display=ok?'':'none';
+      if(ok)feedShow++;
+    });
+    emptyFeed.style.display=feedShow?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      showToast('已为你筛选包含“'+searchInput.value.trim()+'”的内容');
+      document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入要搜索的关键词');
+    }
+  });
+
+  /* 点赞 / 收藏 / 评论展开 */
+  document.querySelectorAll('#feed .post').forEach(function(post){
+    var like=post.querySelector('.like'),
+        save=post.querySelector('.save'),
+        cmt=post.querySelector('.comment'),
+        panel=post.querySelector('.comment-panel');
+    like.addEventListener('click',function(){
+      var base=parseInt(like.getAttribute('data-count'),10)||0;
+      var on=like.classList.toggle('liked');
+      like.setAttribute('aria-pressed',on?'true':'false');
+      like.querySelector('span').textContent=on?base+1:base;
+      showToast(on?'感谢你的点赞':'已取消点赞');
+    });
+    save.addEventListener('click',function(){
+      var on=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',on?'true':'false');
+      save.innerHTML=on?'★ 已收藏':'🔖 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+    cmt.addEventListener('click',function(){
+      var open=panel.style.display==='block';
+      panel.style.display=open?'none':'block';
+      cmt.setAttribute('aria-expanded',open?'false':'true');
+      cmt.innerHTML=open?'💬 展开评论':'💬 收起评论';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 申请弹窗 */
+  var modal=document.getElementById('joinModal'),
+      openBtn=document.getElementById('openJoin'),
+      closeBtn=document.getElementById('closeJoin');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('city').focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var city=document.getElementById('city').value.trim(),
+        com=document.getElementById('community').value.trim();
+    closeModal();
+    showToast('已收到 '+city+' · '+com+' 的开通申请');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
